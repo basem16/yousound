@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Rejim samo-zvuk YouTube - Chist zvuk, nula razkhod na danni."
+  },
+  "toggleCommand": {
+    "message": "Prevklyuchi YouSound"
+  },
+  "appDesc": {
+    "message": "Chist zvuk. Nul razkhod."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktiven"
+  },
+  "activeDesc": {
+    "message": "Samo audio - Ikonomiya na danni"
+  },
+  "noVideo": {
+    "message": "Nyama video za vyzpro izvezhdan"
+  },
+  "shortcut": {
+    "message": "Barzа klavisha:"
+  },
+  "thisMonth": {
+    "message": "Tozi mesec"
+  },
+  "allTime": {
+    "message": "Vinagi"
+  },
+  "usedData": {
+    "message": "Izrazkhod danni"
+  },
+  "savedData": {
+    "message": "Spesteni vs 720p"
+  },
+  "savingPercent": {
+    "message": "Spestyvane"
+  },
+  "listenedTime": {
+    "message": "Oslushano"
+  },
+  "activeTime": {
+    "message": "Aktiven"
+  },
+  "sleepTimer": {
+    "message": "Taymer za syn"
+  },
+  "sleepTimerOff": {
+    "message": "Izkl."
+  },
+  "sleepTimerActive": {
+    "message": "Taymer aktiven:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound pauzirano vyzproizvezhdan"
+  },
+  "exportStats": {
+    "message": "Eksportirane statistiki"
+  },
+  "pipBtn": {
+    "message": "Kartinka v kartinkata"
+  },
+  "chapters": {
+    "message": "Glavi"
+  },
+  "volumeLabel": {
+    "message": "Zvuk"
+  },
+  "appearance": {
+    "message": "Izgled"
+  },
+  "backgroundType": {
+    "message": "Stil na fona"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Izobrazhenie"
+  },
+  "presets": {
+    "message": "Predvaritelni nastroyki"
+  },
+  "customColor": {
+    "message": "Personaliziran tsyat"
+  },
+  "imageUrl": {
+    "message": "URL na izobrazhenie"
+  },
+  "apply": {
+    "message": "Prilozhenie"
+  },
+  "imageHint": {
+    "message": "Postavete direkten URL na izobrazhenie."
+  },
+  "restoreQualityLabel": {
+    "message": "Kachestvo sled izklyuchvane:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Podkrepa"
+  }
+}

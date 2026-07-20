@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Otomatik"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Yalnızca Ses Modu - Saf ses, sıfır veri israfı."
+  },
+  "toggleCommand": {
+    "message": "YouSound'u degistir"
+  },
+  "appDesc": {
+    "message": "Saf Ses. Sıfır Israf."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktif"
+  },
+  "activeDesc": {
+    "message": "Yalnızca ses - Veri tasarrufu"
+  },
+  "noVideo": {
+    "message": "Oynatılan video yok"
+  },
+  "shortcut": {
+    "message": "Kısayol:"
+  },
+  "thisMonth": {
+    "message": "Bu ay"
+  },
+  "allTime": {
+    "message": "Her zaman"
+  },
+  "usedData": {
+    "message": "Kullanılan veri"
+  },
+  "savedData": {
+    "message": "720p'ye gore tasarruf"
+  },
+  "savingPercent": {
+    "message": "Tasarruf"
+  },
+  "listenedTime": {
+    "message": "Dinlendi"
+  },
+  "activeTime": {
+    "message": "Aktif"
+  },
+  "sleepTimer": {
+    "message": "Uyku zamanlayıcısı"
+  },
+  "sleepTimerOff": {
+    "message": "Kapalı"
+  },
+  "sleepTimerActive": {
+    "message": "Zamanlayıcı aktif:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound oynatmayı durdurdu"
+  },
+  "exportStats": {
+    "message": "Istatistikleri dısa aktar"
+  },
+  "pipBtn": {
+    "message": "Resim icinde resim"
+  },
+  "chapters": {
+    "message": "Bolumler"
+  },
+  "volumeLabel": {
+    "message": "Ses"
+  },
+  "appearance": {
+    "message": "Gorunum"
+  },
+  "backgroundType": {
+    "message": "Arka plan stili"
+  },
+  "color": {
+    "message": "Degrade"
+  },
+  "image": {
+    "message": "Resim"
+  },
+  "presets": {
+    "message": "On ayarlar"
+  },
+  "customColor": {
+    "message": "Ozel renk"
+  },
+  "imageUrl": {
+    "message": "Resim URL"
+  },
+  "apply": {
+    "message": "Uygula"
+  },
+  "imageHint": {
+    "message": "Dogrudan resim URL'si yapistirin."
+  },
+  "restoreQualityLabel": {
+    "message": "Kapatıldıgında kalite:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Destek"
+  }
+}

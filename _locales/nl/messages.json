@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Alleen-Audio-Modus - Pure audio, nul dataverspilling."
+  },
+  "toggleCommand": {
+    "message": "YouSound in-/uitschakelen"
+  },
+  "appDesc": {
+    "message": "Pure Audio. Nul verspilling."
+  },
+  "activeTitle": {
+    "message": "YouSound Actief"
+  },
+  "activeDesc": {
+    "message": "Alleen audio - Data besparen"
+  },
+  "noVideo": {
+    "message": "Geen video speelt"
+  },
+  "shortcut": {
+    "message": "Snelkoppeling:"
+  },
+  "thisMonth": {
+    "message": "Deze maand"
+  },
+  "allTime": {
+    "message": "Altijd"
+  },
+  "usedData": {
+    "message": "Gebruikte data"
+  },
+  "savedData": {
+    "message": "Bespaard vs 720p"
+  },
+  "savingPercent": {
+    "message": "Bespaard"
+  },
+  "listenedTime": {
+    "message": "Geluisterd"
+  },
+  "activeTime": {
+    "message": "Actief"
+  },
+  "sleepTimer": {
+    "message": "Slaaptimer"
+  },
+  "sleepTimerOff": {
+    "message": "Uit"
+  },
+  "sleepTimerActive": {
+    "message": "Timer actief:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound heeft het afspelen gepauzeerd"
+  },
+  "exportStats": {
+    "message": "Statistieken exporteren"
+  },
+  "pipBtn": {
+    "message": "Beeld in beeld"
+  },
+  "chapters": {
+    "message": "Hoofdstukken"
+  },
+  "volumeLabel": {
+    "message": "Volume"
+  },
+  "appearance": {
+    "message": "Uiterlijk"
+  },
+  "backgroundType": {
+    "message": "Achtergrondstijl"
+  },
+  "color": {
+    "message": "Verloop"
+  },
+  "image": {
+    "message": "Afbeelding"
+  },
+  "presets": {
+    "message": "Presets"
+  },
+  "customColor": {
+    "message": "Aangepaste kleur"
+  },
+  "imageUrl": {
+    "message": "Afbeeldings-URL"
+  },
+  "apply": {
+    "message": "Toepassen"
+  },
+  "imageHint": {
+    "message": "Plak een directe afbeeldings-URL."
+  },
+  "restoreQualityLabel": {
+    "message": "Kwaliteit na uitschakelen:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Ondersteuning"
+  }
+}

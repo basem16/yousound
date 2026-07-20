@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Automaatne"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube ainult-heli-reziim - Puhas heli, null andmete raiskamine."
+  },
+  "toggleCommand": {
+    "message": "Lulita YouSound"
+  },
+  "appDesc": {
+    "message": "Puhas heli. Null raiskamist."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktiivne"
+  },
+  "activeDesc": {
+    "message": "Ainult heli - Saasta andmeid"
+  },
+  "noVideo": {
+    "message": "Videot ei esitata"
+  },
+  "shortcut": {
+    "message": "Otsetee:"
+  },
+  "thisMonth": {
+    "message": "See kuu"
+  },
+  "allTime": {
+    "message": "Kogu aeg"
+  },
+  "usedData": {
+    "message": "Kasutatud andmed"
+  },
+  "savedData": {
+    "message": "Saastatud vs 720p"
+  },
+  "savingPercent": {
+    "message": "Saastamine"
+  },
+  "listenedTime": {
+    "message": "Kuulatud"
+  },
+  "activeTime": {
+    "message": "Aktiivne"
+  },
+  "sleepTimer": {
+    "message": "Unetaimer"
+  },
+  "sleepTimerOff": {
+    "message": "Valjas"
+  },
+  "sleepTimerActive": {
+    "message": "Taimer aktiivne:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound peatas esituse"
+  },
+  "exportStats": {
+    "message": "Ekspordi statistika"
+  },
+  "pipBtn": {
+    "message": "Pilt pildis"
+  },
+  "chapters": {
+    "message": "Peatukid"
+  },
+  "volumeLabel": {
+    "message": "Helitugevus"
+  },
+  "appearance": {
+    "message": "Valimus"
+  },
+  "backgroundType": {
+    "message": "Tausta stiil"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Pilt"
+  },
+  "presets": {
+    "message": "Eelseaded"
+  },
+  "customColor": {
+    "message": "Kohandatud varv"
+  },
+  "imageUrl": {
+    "message": "Pildi URL"
+  },
+  "apply": {
+    "message": "Rakenda"
+  },
+  "imageHint": {
+    "message": "Kleebi otselink pildile."
+  },
+  "restoreQualityLabel": {
+    "message": "Kvaliteet parast valjallulitamist:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Tugi"
+  }
+}

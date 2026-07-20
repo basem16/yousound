@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Modul doar-audio YouTube - Audio pur, zero risipa de date."
+  },
+  "toggleCommand": {
+    "message": "Comuta YouSound"
+  },
+  "appDesc": {
+    "message": "Audio pur. Zero risipa."
+  },
+  "activeTitle": {
+    "message": "YouSound Activ"
+  },
+  "activeDesc": {
+    "message": "Numai audio - Economisire date"
+  },
+  "noVideo": {
+    "message": "Niciun video redat"
+  },
+  "shortcut": {
+    "message": "Scurtatura:"
+  },
+  "thisMonth": {
+    "message": "Luna aceasta"
+  },
+  "allTime": {
+    "message": "Tot timpul"
+  },
+  "usedData": {
+    "message": "Date utilizate"
+  },
+  "savedData": {
+    "message": "Economisit vs 720p"
+  },
+  "savingPercent": {
+    "message": "Economie"
+  },
+  "listenedTime": {
+    "message": "Ascultat"
+  },
+  "activeTime": {
+    "message": "Activ"
+  },
+  "sleepTimer": {
+    "message": "Cronometru de somn"
+  },
+  "sleepTimerOff": {
+    "message": "Oprit"
+  },
+  "sleepTimerActive": {
+    "message": "Cronometru activ:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound a pus pe pauza"
+  },
+  "exportStats": {
+    "message": "Exporta statistici"
+  },
+  "pipBtn": {
+    "message": "Imagine in imagine"
+  },
+  "chapters": {
+    "message": "Capitole"
+  },
+  "volumeLabel": {
+    "message": "Volum"
+  },
+  "appearance": {
+    "message": "Aspect"
+  },
+  "backgroundType": {
+    "message": "Stilul fundalului"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Imagine"
+  },
+  "presets": {
+    "message": "Setari prestabilite"
+  },
+  "customColor": {
+    "message": "Culoare personalizata"
+  },
+  "imageUrl": {
+    "message": "URL imagine"
+  },
+  "apply": {
+    "message": "Aplica"
+  },
+  "imageHint": {
+    "message": "Lipiti un URL direct al imaginii."
+  },
+  "restoreQualityLabel": {
+    "message": "Calitate dupa dezactivare:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Suport"
+  }
+}

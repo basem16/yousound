@@ -1,0 +1,122 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Swachalit"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Faqt Audio Mode - Shuddha audio, shoonya data barbaad."
+  },
+  "toggleCommand": {
+    "message": "YouSound toggle karo"
+  },
+  "appDesc": {
+    "message": "Shuddha Audio. Shoonya Barbaad."
+  },
+  "activeTitle": {
+    "message": "YouSound Sakriya"
+  },
+  "activeDesc": {
+    "message": "Faqt audio - Data bachav"
+  },
+  "noVideo": {
+    "message": "Koi video chalatu nathi"
+  },
+  "shortcut": {
+    "message": "Shortcut:"
+  },
+  "thisMonth": {
+    "message": "Aa Mahine"
+  },
+  "allTime": {
+    "message": "Badha Samay"
+  },
+  "usedData": {
+    "message": "Vaprayeli data"
+  },
+  "savedData": {
+    "message": "720p samu bachavyu"
+  },
+  "savingPercent": {
+    "message": "Bachav"
+  },
+  "listenedTime": {
+    "message": "Sambhalyu"
+  },
+  "activeTime": {
+    "message": "Sakriya"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Band"
+  },
+  "sleepTimerActive": {
+    "message": "Timer chaltu aache:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound e playback rukaavyu"
+  },
+  "exportStats": {
+    "message": "Aankda export karo"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Prakarano"
+  },
+  "volumeLabel": {
+    "message": "Awaj"
+  },
+  "appearance": {
+    "message": "Dekhav"
+  },
+  "backgroundType": {
+    "message": "Background Shaili"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Chira"
+  },
+  "presets": {
+    "message": "Preset"
+  },
+  "customColor": {
+    "message": "Custom Rang"
+  },
+  "imageUrl": {
+    "message": "Chitra URL"
+  },
+  "apply": {
+    "message": "Lagoo Karo"
+  },
+  "imageHint": {
+    "message": "Seedhi chitra URL chipkavo."
+  },
+  "restoreQualityLabel": {
+    "message": "Band karya pachhi quality:"
+  },
+  "developedBy": {
+    "message": "Madad"
+  }
+}

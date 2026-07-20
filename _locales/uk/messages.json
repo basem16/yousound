@@ -1,0 +1,122 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Avto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Rezhim tilky-zvuku YouTube - Chisty zvuk, nul vitrat."
+  },
+  "toggleCommand": {
+    "message": "Peremnyknuty YouSound"
+  },
+  "appDesc": {
+    "message": "Chisty zvuk. Nul vytrat."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktyvnyj"
+  },
+  "activeDesc": {
+    "message": "Tilky audio - Ekonomiya danyh"
+  },
+  "noVideo": {
+    "message": "Video ne vidtvoryuyetsya"
+  },
+  "shortcut": {
+    "message": "Yarlyq:"
+  },
+  "thisMonth": {
+    "message": "Coj misyac"
+  },
+  "allTime": {
+    "message": "Vyes chas"
+  },
+  "usedData": {
+    "message": "Vykorystano"
+  },
+  "savedData": {
+    "message": "Zaoshchadzheno vs 720p"
+  },
+  "savingPercent": {
+    "message": "Ekonomiya"
+  },
+  "listenedTime": {
+    "message": "Prosluhano"
+  },
+  "activeTime": {
+    "message": "Aktyvno"
+  },
+  "sleepTimer": {
+    "message": "Tajmer snu"
+  },
+  "sleepTimerOff": {
+    "message": "Vykl"
+  },
+  "sleepTimerActive": {
+    "message": "Tajmer aktyvnyj:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound postavyv na pauzu"
+  },
+  "exportStats": {
+    "message": "Eksport statystyky"
+  },
+  "pipBtn": {
+    "message": "Kartynka v kartynci"
+  },
+  "chapters": {
+    "message": "Rozdily"
+  },
+  "volumeLabel": {
+    "message": "Guchnist"
+  },
+  "appearance": {
+    "message": "Zovnishnij vyglyad"
+  },
+  "backgroundType": {
+    "message": "Styl fonu"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Zobrazhennya"
+  },
+  "presets": {
+    "message": "Presety"
+  },
+  "customColor": {
+    "message": "Vlasnyi kolir"
+  },
+  "imageUrl": {
+    "message": "URL зображення"
+  },
+  "apply": {
+    "message": "Zastosuvaty"
+  },
+  "imageHint": {
+    "message": "Vnavte pryame posylannya na zobrazhennya."
+  },
+  "restoreQualityLabel": {
+    "message": "Yakist pislya vymknennya:"
+  },
+  "developedBy": {
+    "message": "Pidtrymka"
+  }
+}

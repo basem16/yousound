@@ -1,0 +1,122 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Aaposhap"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Kewal Audio Mode - Shuddha audio, shunya data naash."
+  },
+  "toggleCommand": {
+    "message": "YouSound toggle kara"
+  },
+  "appDesc": {
+    "message": "Shuddha Audio. Shunya Naash."
+  },
+  "activeTitle": {
+    "message": "YouSound Sakriya"
+  },
+  "activeDesc": {
+    "message": "Kewal audio - Data bachva"
+  },
+  "noVideo": {
+    "message": "Kuthala video chalat nahi"
+  },
+  "shortcut": {
+    "message": "Sartcut:"
+  },
+  "thisMonth": {
+    "message": "Ya Mahinyat"
+  },
+  "allTime": {
+    "message": "Sarav vel"
+  },
+  "usedData": {
+    "message": "Vaparleli data"
+  },
+  "savedData": {
+    "message": "720p peksha bachavle"
+  },
+  "savingPercent": {
+    "message": "Bachav"
+  },
+  "listenedTime": {
+    "message": "Aikle"
+  },
+  "activeTime": {
+    "message": "Sakriya"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Band"
+  },
+  "sleepTimerActive": {
+    "message": "Timer sakriya:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound ne playback thambavle"
+  },
+  "exportStats": {
+    "message": "Aakde export kara"
+  },
+  "pipBtn": {
+    "message": "Chitra madhe chitra"
+  },
+  "chapters": {
+    "message": "Adhyay"
+  },
+  "volumeLabel": {
+    "message": "Avaj"
+  },
+  "appearance": {
+    "message": "Dikhana"
+  },
+  "backgroundType": {
+    "message": "Background Shaili"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Chitra"
+  },
+  "presets": {
+    "message": "Poorvnirdhaarit"
+  },
+  "customColor": {
+    "message": "Swatacha Rang"
+  },
+  "imageUrl": {
+    "message": "Chitracha URL"
+  },
+  "apply": {
+    "message": "Lagoo kara"
+  },
+  "imageHint": {
+    "message": "Saral chitra URL chipkava."
+  },
+  "restoreQualityLabel": {
+    "message": "Band khelyavar quality:"
+  },
+  "developedBy": {
+    "message": "Madad"
+  }
+}

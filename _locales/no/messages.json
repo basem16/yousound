@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube kun-lyd-modus - Ren lyd, null datasvinn."
+  },
+  "toggleCommand": {
+    "message": "Bytt YouSound"
+  },
+  "appDesc": {
+    "message": "Ren lyd. Null slosing."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktiv"
+  },
+  "activeDesc": {
+    "message": "Bare lyd - Spar data"
+  },
+  "noVideo": {
+    "message": "Ingen video spilles av"
+  },
+  "shortcut": {
+    "message": "Hurtigtast:"
+  },
+  "thisMonth": {
+    "message": "Denne maneden"
+  },
+  "allTime": {
+    "message": "Alltid"
+  },
+  "usedData": {
+    "message": "Data brugt"
+  },
+  "savedData": {
+    "message": "Spart vs 720p"
+  },
+  "savingPercent": {
+    "message": "Spart"
+  },
+  "listenedTime": {
+    "message": "Lyttet"
+  },
+  "activeTime": {
+    "message": "Aktiv"
+  },
+  "sleepTimer": {
+    "message": "Sovntimer"
+  },
+  "sleepTimerOff": {
+    "message": "Av"
+  },
+  "sleepTimerActive": {
+    "message": "Timer aktiv:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound satte avspillingen pa pause"
+  },
+  "exportStats": {
+    "message": "Eksporter statistikk"
+  },
+  "pipBtn": {
+    "message": "Bilde i bilde"
+  },
+  "chapters": {
+    "message": "Kapitler"
+  },
+  "volumeLabel": {
+    "message": "Volum"
+  },
+  "appearance": {
+    "message": "Utseende"
+  },
+  "backgroundType": {
+    "message": "Bakgrunnsstil"
+  },
+  "color": {
+    "message": "Overgang"
+  },
+  "image": {
+    "message": "Bilde"
+  },
+  "presets": {
+    "message": "Forhansinnstillinger"
+  },
+  "customColor": {
+    "message": "Egendefinert farge"
+  },
+  "imageUrl": {
+    "message": "Bilde-URL"
+  },
+  "apply": {
+    "message": "Bruk"
+  },
+  "imageHint": {
+    "message": "Lim inn en direkte bilde-URL."
+  },
+  "restoreQualityLabel": {
+    "message": "Kvalitet etter deaktivering:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Stotte"
+  }
+}

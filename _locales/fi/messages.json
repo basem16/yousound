@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Automaattinen"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube vain-aani-tila - Puhdas aani, nolla datan haaskausta."
+  },
+  "toggleCommand": {
+    "message": "Vaihtaa YouSound"
+  },
+  "appDesc": {
+    "message": "Puhdas aani. Nolla hukkaa."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktiivinen"
+  },
+  "activeDesc": {
+    "message": "Vain aani - Tallenna tietoa"
+  },
+  "noVideo": {
+    "message": "Ei videota toistossa"
+  },
+  "shortcut": {
+    "message": "Pikakuvake:"
+  },
+  "thisMonth": {
+    "message": "Tana kuussa"
+  },
+  "allTime": {
+    "message": "Koko ajan"
+  },
+  "usedData": {
+    "message": "Kaytetyt tiedot"
+  },
+  "savedData": {
+    "message": "Saastetty vs 720p"
+  },
+  "savingPercent": {
+    "message": "Saasto"
+  },
+  "listenedTime": {
+    "message": "Kuunneltu"
+  },
+  "activeTime": {
+    "message": "Aktiivinen"
+  },
+  "sleepTimer": {
+    "message": "Uniajastin"
+  },
+  "sleepTimerOff": {
+    "message": "Pois"
+  },
+  "sleepTimerActive": {
+    "message": "Ajastin aktiivinen:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound keskeytti toiston"
+  },
+  "exportStats": {
+    "message": "Vie tilastot"
+  },
+  "pipBtn": {
+    "message": "Kuva kuvassa"
+  },
+  "chapters": {
+    "message": "Luvut"
+  },
+  "volumeLabel": {
+    "message": "Aanenvoimakkuus"
+  },
+  "appearance": {
+    "message": "Ulkoasu"
+  },
+  "backgroundType": {
+    "message": "Taustatyyli"
+  },
+  "color": {
+    "message": "Liukenevuus"
+  },
+  "image": {
+    "message": "Kuva"
+  },
+  "presets": {
+    "message": "Esiasetukset"
+  },
+  "customColor": {
+    "message": "Mukautettu vari"
+  },
+  "imageUrl": {
+    "message": "Kuvan URL"
+  },
+  "apply": {
+    "message": "Kayta"
+  },
+  "imageHint": {
+    "message": "Liita suora kuvan URL."
+  },
+  "restoreQualityLabel": {
+    "message": "Laatu poistamisen jalkeen:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Tuki"
+  }
+}

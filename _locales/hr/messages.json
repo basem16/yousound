@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube samo-zvuk nacin rada - Cisti zvuk, nula rasipanja."
+  },
+  "toggleCommand": {
+    "message": "Ukljuci/iskljuci YouSound"
+  },
+  "appDesc": {
+    "message": "Cisti zvuk. Nula rasipanja."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktivan"
+  },
+  "activeDesc": {
+    "message": "Samo zvuk - Usteda podataka"
+  },
+  "noVideo": {
+    "message": "Nema videa koji se reproducira"
+  },
+  "shortcut": {
+    "message": "Pretica:"
+  },
+  "thisMonth": {
+    "message": "Ovaj mjesec"
+  },
+  "allTime": {
+    "message": "Sve vrijeme"
+  },
+  "usedData": {
+    "message": "Koristeni podaci"
+  },
+  "savedData": {
+    "message": "Ustedeno vs 720p"
+  },
+  "savingPercent": {
+    "message": "Usteda"
+  },
+  "listenedTime": {
+    "message": "Presluhano"
+  },
+  "activeTime": {
+    "message": "Aktivno"
+  },
+  "sleepTimer": {
+    "message": "Tajmer za spavanje"
+  },
+  "sleepTimerOff": {
+    "message": "Isklj."
+  },
+  "sleepTimerActive": {
+    "message": "Tajmer aktivan:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound je pauzirao reproduciranje"
+  },
+  "exportStats": {
+    "message": "Izvezi statistike"
+  },
+  "pipBtn": {
+    "message": "Slika u slici"
+  },
+  "chapters": {
+    "message": "Poglavlja"
+  },
+  "volumeLabel": {
+    "message": "Glasnoca"
+  },
+  "appearance": {
+    "message": "Izgled"
+  },
+  "backgroundType": {
+    "message": "Stil pozadine"
+  },
+  "color": {
+    "message": "Prijelaz boja"
+  },
+  "image": {
+    "message": "Slika"
+  },
+  "presets": {
+    "message": "Predpostavke"
+  },
+  "customColor": {
+    "message": "Prilagodena boja"
+  },
+  "imageUrl": {
+    "message": "URL slike"
+  },
+  "apply": {
+    "message": "Primijeni"
+  },
+  "imageHint": {
+    "message": "Zaljepite direktan URL slike."
+  },
+  "restoreQualityLabel": {
+    "message": "Kvaliteta nakon iskljucivanja:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Podrska"
+  }
+}

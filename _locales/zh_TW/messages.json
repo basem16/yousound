@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Zidong"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Chun Yinxun Moshi - Chunjing yinxun, ling shuju langfei."
+  },
+  "toggleCommand": {
+    "message": "Qiehuan YouSound"
+  },
+  "appDesc": {
+    "message": "Chunjing Yinxun. Ling Langfei."
+  },
+  "activeTitle": {
+    "message": "YouSound Yi Qiyong"
+  },
+  "activeDesc": {
+    "message": "Chun yinxun moshi - Jie sheng liu liang"
+  },
+  "noVideo": {
+    "message": "Mei you zhengzai bofang de yingpian"
+  },
+  "shortcut": {
+    "message": "Kuaijie jian:"
+  },
+  "thisMonth": {
+    "message": "Ben Yue"
+  },
+  "allTime": {
+    "message": "Suoyou Shijian"
+  },
+  "usedData": {
+    "message": "Yi Yong Liu Liang"
+  },
+  "savedData": {
+    "message": "Yu 720p Xiang Bi Jie Sheng"
+  },
+  "savingPercent": {
+    "message": "Jie Sheng"
+  },
+  "listenedTime": {
+    "message": "Shoutingshijian"
+  },
+  "activeTime": {
+    "message": "Huoyueshijian"
+  },
+  "sleepTimer": {
+    "message": "Shuyinjishiqi"
+  },
+  "sleepTimerOff": {
+    "message": "Guanbi"
+  },
+  "sleepTimerActive": {
+    "message": "Jishiqi Yijidong:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound Yi Zanting Bofang"
+  },
+  "exportStats": {
+    "message": "Kuaijin Tongji"
+  },
+  "pipBtn": {
+    "message": "Zimupianmian"
+  },
+  "chapters": {
+    "message": "Zhangjie"
+  },
+  "volumeLabel": {
+    "message": "Yinliang"
+  },
+  "appearance": {
+    "message": "Waigguan"
+  },
+  "backgroundType": {
+    "message": "Bejing Yangshi"
+  },
+  "color": {
+    "message": "Jianbian"
+  },
+  "image": {
+    "message": "Tupian"
+  },
+  "presets": {
+    "message": "Yushe"
+  },
+  "customColor": {
+    "message": "Zidingyi Yanse"
+  },
+  "imageUrl": {
+    "message": "Tupian URL"
+  },
+  "apply": {
+    "message": "Yingyong"
+  },
+  "imageHint": {
+    "message": "Niantie Zhijie Tupian URL."
+  },
+  "restoreQualityLabel": {
+    "message": "Guanbi Hou Huazhi:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Zhichi"
+  }
+}

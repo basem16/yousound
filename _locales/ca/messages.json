@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Mode nomes audio de YouTube - Audio pur, zero malbaratament."
+  },
+  "toggleCommand": {
+    "message": "Alternar YouSound"
+  },
+  "appDesc": {
+    "message": "Audio pur. Zero malbaratament."
+  },
+  "activeTitle": {
+    "message": "YouSound Actiu"
+  },
+  "activeDesc": {
+    "message": "Nomes audio - Estalvi de dades"
+  },
+  "noVideo": {
+    "message": "Cap video s'esta reproduint"
+  },
+  "shortcut": {
+    "message": "Drecera:"
+  },
+  "thisMonth": {
+    "message": "Aquest mes"
+  },
+  "allTime": {
+    "message": "Tot el temps"
+  },
+  "usedData": {
+    "message": "Dades utilitzades"
+  },
+  "savedData": {
+    "message": "Estalviat vs 720p"
+  },
+  "savingPercent": {
+    "message": "Estalvi"
+  },
+  "listenedTime": {
+    "message": "Escoltat"
+  },
+  "activeTime": {
+    "message": "Actiu"
+  },
+  "sleepTimer": {
+    "message": "Temporitzador de son"
+  },
+  "sleepTimerOff": {
+    "message": "Apagat"
+  },
+  "sleepTimerActive": {
+    "message": "Temporitzador actiu:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound ha pausat la reproduccio"
+  },
+  "exportStats": {
+    "message": "Exportar estadistiques"
+  },
+  "pipBtn": {
+    "message": "Imatge en imatge"
+  },
+  "chapters": {
+    "message": "Capitols"
+  },
+  "volumeLabel": {
+    "message": "Volum"
+  },
+  "appearance": {
+    "message": "Aparenca"
+  },
+  "backgroundType": {
+    "message": "Estil de fons"
+  },
+  "color": {
+    "message": "Degradat"
+  },
+  "image": {
+    "message": "Imatge"
+  },
+  "presets": {
+    "message": "Preajustos"
+  },
+  "customColor": {
+    "message": "Color personalitzat"
+  },
+  "imageUrl": {
+    "message": "URL de la imatge"
+  },
+  "apply": {
+    "message": "Aplicar"
+  },
+  "imageHint": {
+    "message": "Enganxeu una URL d'imatge directa."
+  },
+  "restoreQualityLabel": {
+    "message": "Qualitat en desactivar:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Suport"
+  }
+}

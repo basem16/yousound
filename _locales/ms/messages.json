@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Mod Audio Sahaja YouTube - Audio tulen, sifar pembaziran data."
+  },
+  "toggleCommand": {
+    "message": "Togol YouSound"
+  },
+  "appDesc": {
+    "message": "Audio tulen. Sifar pembaziran."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktif"
+  },
+  "activeDesc": {
+    "message": "Audio sahaja - Jimat data"
+  },
+  "noVideo": {
+    "message": "Tiada Video Dimainkan"
+  },
+  "shortcut": {
+    "message": "Pintasan:"
+  },
+  "thisMonth": {
+    "message": "Bulan Ini"
+  },
+  "allTime": {
+    "message": "Sepanjang Masa"
+  },
+  "usedData": {
+    "message": "Data Digunakan"
+  },
+  "savedData": {
+    "message": "Dijimat vs 720p"
+  },
+  "savingPercent": {
+    "message": "Penjimatan"
+  },
+  "listenedTime": {
+    "message": "Didengar"
+  },
+  "activeTime": {
+    "message": "Aktif"
+  },
+  "sleepTimer": {
+    "message": "Pemasa Tidur"
+  },
+  "sleepTimerOff": {
+    "message": "Mati"
+  },
+  "sleepTimerActive": {
+    "message": "Pemasa aktif:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound menjeda main balik"
+  },
+  "exportStats": {
+    "message": "Eksport Statistik"
+  },
+  "pipBtn": {
+    "message": "Gambar dalam Gambar"
+  },
+  "chapters": {
+    "message": "Bab"
+  },
+  "volumeLabel": {
+    "message": "Kelantangan"
+  },
+  "appearance": {
+    "message": "Penampilan"
+  },
+  "backgroundType": {
+    "message": "Gaya Latar Belakang"
+  },
+  "color": {
+    "message": "Kecerunan"
+  },
+  "image": {
+    "message": "Imej"
+  },
+  "presets": {
+    "message": "Tetapan Praset"
+  },
+  "customColor": {
+    "message": "Warna Tersuai"
+  },
+  "imageUrl": {
+    "message": "URL Imej"
+  },
+  "apply": {
+    "message": "Guna"
+  },
+  "imageHint": {
+    "message": "Tampal URL imej terus."
+  },
+  "restoreQualityLabel": {
+    "message": "Kualiti selepas dimatikan:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Sokongan"
+  }
+}

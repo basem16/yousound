@@ -1,0 +1,78 @@
+﻿{
+    "action":  {
+                   "default_icon":  {
+                                        "128":  "icons/icon128.png",
+                                        "16":  "icons/icon16.png",
+                                        "32":  "icons/icon32.png",
+                                        "48":  "icons/icon48.png"
+                                    },
+                   "default_popup":  "popup.html"
+               },
+    "background":  {
+                       "service_worker":  "background.js"
+                   },
+    "commands":  {
+                     "toggle-audio-mode":  {
+                                               "description":  "__MSG_toggleCommand__",
+                                               "suggested_key":  {
+                                                                     "default":  "Alt+Shift+A",
+                                                                     "linux":  "Alt+Shift+A",
+                                                                     "mac":  "Alt+Shift+A",
+                                                                     "windows":  "Alt+Shift+A"
+                                                                 }
+                                           }
+                 },
+    "content_scripts":  [
+                            {
+                                "css":  [
+                                            "overlay.css"
+                                        ],
+                                "js":  [
+                                           "content.js"
+                                       ],
+                                "matches":  [
+                                                "https://www.youtube.com/watch*"
+                                            ],
+                                "run_at":  "document_idle"
+                            }
+                        ],
+    "content_security_policy":  {
+                                    "extension_pages":  "script-src 'self'; object-src 'self'"
+                                },
+    "default_locale":  "en",
+    "description":  "__MSG_extDescription__",
+    "homepage_url":  "https://github.com/Ahmed/youtube-audio-mode",
+    "host_permissions":  [
+                             "https://www.youtube.com/watch*"
+                         ],
+    "icons":  {
+                  "128":  "icons/icon128.png",
+                  "16":  "icons/icon16.png",
+                  "32":  "icons/icon32.png",
+                  "48":  "icons/icon48.png"
+              },
+    "manifest_version":  3,
+    "name":  "__MSG_appName__",
+    "permissions":  [
+                        "storage",
+                        "activeTab",
+                        "scripting",
+                        "webNavigation"
+                    ],
+    "version":  "3.4.0",
+    "web_accessible_resources":  [
+                                     {
+                                         "matches":  [
+                                                         "https://www.youtube.com/*"
+                                                     ],
+                                         "resources":  [
+                                                           "overlay.css",
+                                                           "fonts/Cairo-Variable.ttf",
+                                                           "_locales/en/messages.json",
+                                                           "_locales/ar/messages.json",
+                                                           "inject.js"
+                                                       ]
+                                     }
+                                 ]
+}
+

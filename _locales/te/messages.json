@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Swayamchalit"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Matrame Audio Mode - Svaccha audio, soonya data naashti."
+  },
+  "toggleCommand": {
+    "message": "YouSound maattadam"
+  },
+  "appDesc": {
+    "message": "Svaccha Audio. Soonya Naashti."
+  },
+  "activeTitle": {
+    "message": "YouSound Charustundi"
+  },
+  "activeDesc": {
+    "message": "Maatrame audio - Data adupu"
+  },
+  "noVideo": {
+    "message": "Emi Video Play Kaavadam Laedu"
+  },
+  "shortcut": {
+    "message": "Shortcut:"
+  },
+  "thisMonth": {
+    "message": "Ee Masam"
+  },
+  "allTime": {
+    "message": "Ela Vespu"
+  },
+  "usedData": {
+    "message": "Upayoginchin data"
+  },
+  "savedData": {
+    "message": "720p kante adimuvu"
+  },
+  "savingPercent": {
+    "message": "Adimuvu"
+  },
+  "listenedTime": {
+    "message": "Vinagaliyabadindi"
+  },
+  "activeTime": {
+    "message": "Charustundi"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Musinivi"
+  },
+  "sleepTimerActive": {
+    "message": "Timer charustundi:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound playback aapisindi"
+  },
+  "exportStats": {
+    "message": "Sangakyanlu export cheyyandi"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Adhyayalu"
+  },
+  "volumeLabel": {
+    "message": "Volume"
+  },
+  "appearance": {
+    "message": "Dekhane"
+  },
+  "backgroundType": {
+    "message": "Paisal Laenagu"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Chitra"
+  },
+  "presets": {
+    "message": "Preset"
+  },
+  "customColor": {
+    "message": "Custom Rangu"
+  },
+  "imageUrl": {
+    "message": "Chitra URL"
+  },
+  "apply": {
+    "message": "Cheyyandi"
+  },
+  "imageHint": {
+    "message": "Nerithan chitra URL vellu cheyyandi."
+  },
+  "restoreQualityLabel": {
+    "message": "Musinivindi paina tharam:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Sahaya"
+  }
+}

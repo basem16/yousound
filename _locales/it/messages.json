@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Modalità solo audio YouTube - Audio puro, zero spreco di dati."
+  },
+  "toggleCommand": {
+    "message": "Attiva/disattiva YouSound"
+  },
+  "appDesc": {
+    "message": "Audio puro. Zero sprechi."
+  },
+  "activeTitle": {
+    "message": "YouSound Attivo"
+  },
+  "activeDesc": {
+    "message": "Solo audio - Risparmio dati"
+  },
+  "noVideo": {
+    "message": "Nessun video in riproduzione"
+  },
+  "shortcut": {
+    "message": "Scorciatoia:"
+  },
+  "thisMonth": {
+    "message": "Questo mese"
+  },
+  "allTime": {
+    "message": "Sempre"
+  },
+  "usedData": {
+    "message": "Dati usati"
+  },
+  "savedData": {
+    "message": "Risparmiato vs 720p"
+  },
+  "savingPercent": {
+    "message": "Risparmio"
+  },
+  "listenedTime": {
+    "message": "Ascoltato"
+  },
+  "activeTime": {
+    "message": "Ativo"
+  },
+  "sleepTimer": {
+    "message": "Timer sonno"
+  },
+  "sleepTimerOff": {
+    "message": "Off"
+  },
+  "sleepTimerActive": {
+    "message": "Timer attivo:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound ha messo in pausa"
+  },
+  "exportStats": {
+    "message": "Esporta statistiche"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Capitoli"
+  },
+  "volumeLabel": {
+    "message": "Volume"
+  },
+  "appearance": {
+    "message": "Aspetto"
+  },
+  "backgroundType": {
+    "message": "Stile sfondo"
+  },
+  "color": {
+    "message": "Gradiente"
+  },
+  "image": {
+    "message": "Immagine"
+  },
+  "presets": {
+    "message": "Predefiniti"
+  },
+  "customColor": {
+    "message": "Colore personalizzato"
+  },
+  "imageUrl": {
+    "message": "URL immagine"
+  },
+  "apply": {
+    "message": "Applica"
+  },
+  "imageHint": {
+    "message": "Incolla un URL immagine diretto."
+  },
+  "restoreQualityLabel": {
+    "message": "Qualità dopo disattivazione:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Supporto"
+  }
+}

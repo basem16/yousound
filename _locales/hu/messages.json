@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube csak-hang mod - Tiszta hang, nulla adatpazarlas."
+  },
+  "toggleCommand": {
+    "message": "YouSound kapcsolasa"
+  },
+  "appDesc": {
+    "message": "Tiszta hang. Nulla pazarlas."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktiv"
+  },
+  "activeDesc": {
+    "message": "Csak hang - Adatmegtakaritas"
+  },
+  "noVideo": {
+    "message": "Nem jatszik video"
+  },
+  "shortcut": {
+    "message": "Billentyu:"
+  },
+  "thisMonth": {
+    "message": "Ezen a honap"
+  },
+  "allTime": {
+    "message": "Mindkor"
+  },
+  "usedData": {
+    "message": "Hasznalt adatok"
+  },
+  "savedData": {
+    "message": "Megtakaritva vs 720p"
+  },
+  "savingPercent": {
+    "message": "Megtakaritas"
+  },
+  "listenedTime": {
+    "message": "Meghallgatva"
+  },
+  "activeTime": {
+    "message": "Aktiv"
+  },
+  "sleepTimer": {
+    "message": "Alszasido"
+  },
+  "sleepTimerOff": {
+    "message": "Ki"
+  },
+  "sleepTimerActive": {
+    "message": "Ido aktiv:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound szineteltette a lejatstast"
+  },
+  "exportStats": {
+    "message": "Statisztikak exportalasa"
+  },
+  "pipBtn": {
+    "message": "Kep a kepben"
+  },
+  "chapters": {
+    "message": "Fejezetek"
+  },
+  "volumeLabel": {
+    "message": "Hangerosseg"
+  },
+  "appearance": {
+    "message": "Megjelenes"
+  },
+  "backgroundType": {
+    "message": "HatterStilus"
+  },
+  "color": {
+    "message": "Atmeneti szin"
+  },
+  "image": {
+    "message": "Kep"
+  },
+  "presets": {
+    "message": "Elbeallitasok"
+  },
+  "customColor": {
+    "message": "Egyeni szin"
+  },
+  "imageUrl": {
+    "message": "Kep URL"
+  },
+  "apply": {
+    "message": "Alkalmazas"
+  },
+  "imageHint": {
+    "message": "Illesszen be egy kozvetlen kep-URL-t."
+  },
+  "restoreQualityLabel": {
+    "message": "Minoseg kikapcsolas utan:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Tamogatas"
+  }
+}

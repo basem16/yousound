@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouSound</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="ys-header">
+    <div class="ys-logo">
+      <div class="ys-bars">
+        <span class="bar b1"></span>
+        <span class="bar b2"></span>
+        <span class="bar b3"></span>
+        <span class="bar b4"></span>
+        <span class="bar b5"></span>
+      </div>
+      <div class="ys-brand">
+        <span class="ys-you">You</span><span class="ys-sound">Sound</span>
+      </div>
+    </div>
+    <button class="ys-lang-btn" id="ys-lang-btn" title="Language" aria-label="Change language">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/>
+        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+      </svg>
+      <span id="ys-lang-label">EN</span>
+    </button>
+  </header>
+
+  <!-- ===== LANGUAGE DROPDOWN ===== -->
+  <div class="ys-lang-panel" id="ys-lang-panel" aria-hidden="true">
+    <div class="ys-lang-search-wrap">
+      <input type="text" id="ys-lang-search" class="ys-lang-search" placeholder="Search language..." autocomplete="off">
+    </div>
+    <div class="ys-lang-list" id="ys-lang-list"></div>
+  </div>
+
+  <!-- ===== TOGGLE CARD ===== -->
+  <div class="ys-toggle-card">
+    <div class="ys-toggle-info">
+      <label class="ys-toggle" aria-label="Toggle YouSound">
+        <input type="checkbox" id="ys-toggle" autocomplete="off">
+        <span class="ys-toggle-track"><span class="ys-toggle-thumb"></span></span>
+      </label>
+      <div class="ys-toggle-text">
+        <span class="ys-toggle-title" id="ys-toggle-title">وضع الصوت فقط</span>
+        <span class="ys-toggle-sub" id="ys-toggle-sub">وفّر الإنترنت، استمع بالصوت</span>
+      </div>
+    </div>
+    <div class="ys-status-dot" id="ys-status-dot"></div>
+  </div>
+
+  <!-- ===== NO VIDEO ===== -->
+  <div class="ys-no-video" id="ys-no-video" style="display:none">
+    <div class="ys-no-video-icon-wrapper">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="ys-no-video-svg">
+        <polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/>
+      </svg>
+    </div>
+    <div class="ys-no-video-meta">
+      <span id="ys-no-video-text" class="ys-no-video-title">لم يتم تشغيل أي فيديو</span>
+      <span id="ys-no-video-desc" class="ys-no-video-desc">يرجى الانتقال إلى يوتيوب وتفعيل وضع الصوت</span>
+    </div>
+    <button class="ys-open-youtube-btn" id="ys-open-youtube-btn">
+      <svg class="ys-youtube-icon-svg" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+      </svg>
+      <span id="ys-lbl-open-youtube">الانتقال إلى يوتيوب</span>
+    </button>
+  </div>
+
+  <!-- ===== NOW PLAYING PLAYER CARD ===== -->
+  <div class="ys-player-card" id="ys-player-card" style="display:none">
+
+    <!-- Thumbnail + Meta -->
+    <div class="ys-player-top">
+      <div class="ys-player-thumb-wrap">
+        <img class="ys-player-thumb" id="ys-player-thumb" src="" alt="">
+        <div class="ys-player-thumb-badge">
+          <span class="ys-dot-mini"></span>
+          <span id="ys-saving-badge">~98% توفير</span>
+        </div>
+      </div>
+      <div class="ys-player-meta">
+        <div class="ys-player-title" id="ys-player-title">—</div>
+        <div class="ys-player-channel" id="ys-player-channel"></div>
+      </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="ys-progress-wrap">
+      <input type="range" id="ys-seek" class="ys-seek-bar" min="0" max="100" value="0" step="0.1">
+      <div class="ys-seek-fill" id="ys-seek-fill"></div>
+      <div class="ys-times">
+        <span id="ys-current-time">0:00</span>
+        <span id="ys-duration">0:00</span>
+      </div>
+    </div>
+
+    <!-- Controls Row -->
+    <div class="ys-controls-row">
+
+      <!-- Volume -->
+      <div class="ys-vol-group">
+        <button class="ys-ctrl-btn ys-mute-btn" id="ys-mute-btn" title="Mute">
+          <svg id="ys-vol-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+        </button>
+        <input type="range" id="ys-vol-slider" class="ys-vol-slider" min="0" max="100" value="100">
+        <span class="ys-vol-pct" id="ys-vol-pct">100%</span>
+      </div>
+
+      <!-- Speed -->
+      <div class="ys-speed-wrap">
+        <select id="ys-speed" class="ys-speed-select" title="Speed">
+          <option value="0.5">0.5×</option>
+          <option value="0.75">0.75×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.25">1.25×</option>
+          <option value="1.5">1.5×</option>
+          <option value="1.75">1.75×</option>
+          <option value="2">2×</option>
+        </select>
+      </div>
+
+    </div>
+
+    <!-- Playback Buttons -->
+    <div class="ys-playback-row">
+      <button class="ys-ctrl-btn ys-skip-btn" id="ys-seek-back" title="-10s">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/>
+          <text x="12" y="15" text-anchor="middle" font-size="6" fill="currentColor">10</text>
+        </svg>
+      </button>
+
+      <button class="ys-play-pause-btn" id="ys-play-pause" title="Play / Pause">
+        <!-- Play icon -->
+        <svg id="ys-icon-play" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <polygon points="5 3 19 12 5 21 5 3"/>
+        </svg>
+        <!-- Pause icon (hidden by default) -->
+        <svg id="ys-icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="display:none">
+          <rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>
+        </svg>
+      </button>
+
+      <button class="ys-ctrl-btn ys-skip-btn" id="ys-seek-fwd" title="+10s">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 5V1l5 5-5 5V7c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6h2c0 4.42-3.58 8-8 8s-8-3.58-8-8 3.58-8 8-8z"/>
+          <text x="12" y="15" text-anchor="middle" font-size="6" fill="currentColor">10</text>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- ===== STATS ===== -->
+  <section class="ys-section">
+    <div class="ys-section-head">
+      <span class="ys-section-title" id="ys-lbl-stats">الإحصائيات</span>
+      <div class="ys-tabs">
+        <button class="ys-tab active" id="ys-tab-month" data-tab="month">هذا الشهر</button>
+        <button class="ys-tab" id="ys-tab-all" data-tab="all">كل الوقت</button>
+      </div>
+    </div>
+    <div class="ys-stats-grid">
+      <div class="ys-stat-card">
+        <div class="ys-stat-icon">📡</div>
+        <div class="ys-stat-val" id="ys-stat-used">0 MB</div>
+        <div class="ys-stat-lbl" id="ys-lbl-used">البيانات المستخدمة</div>
+      </div>
+      <div class="ys-stat-card ys-stat-highlight">
+        <div class="ys-stat-icon">🎧</div>
+        <div class="ys-stat-val gradient-text" id="ys-stat-listened">0m</div>
+        <div class="ys-stat-lbl" id="ys-lbl-listened">وقت الاستماع</div>
+      </div>
+      <div class="ys-stat-card ys-stat-highlight">
+        <div class="ys-stat-icon">💾</div>
+        <div class="ys-stat-val gradient-text" id="ys-stat-saved">0 MB</div>
+        <div class="ys-stat-lbl" id="ys-lbl-saved">التوفير (مقارنة بـ 720p)</div>
+      </div>
+      <div class="ys-stat-card">
+        <div class="ys-stat-icon">⚡</div>
+        <div class="ys-stat-val gradient-text" id="ys-stat-saving">98%</div>
+        <div class="ys-stat-lbl" id="ys-lbl-saving">نسبة التوفير</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SLEEP TIMER ===== -->
+  <section class="ys-section">
+    <div class="ys-section-title" id="ys-lbl-sleep">مؤقت النوم</div>
+    <div class="ys-sleep-row">
+      <button class="ys-sleep-chip active" data-min="0" id="ys-sleep-off">إيقاف</button>
+      <button class="ys-sleep-chip" data-min="15">15m</button>
+      <button class="ys-sleep-chip" data-min="30">30m</button>
+      <button class="ys-sleep-chip" data-min="60">1h</button>
+      <button class="ys-sleep-chip" data-min="90">90m</button>
+      <button class="ys-sleep-chip" data-min="120">2h</button>
+    </div>
+    <div class="ys-sleep-status" id="ys-sleep-status" style="display:none"></div>
+  </section>
+
+  <!-- ===== QUALITY AFTER OFF ===== -->
+  <section class="ys-section">
+    <label class="ys-quality-label" id="ys-lbl-quality" for="ys-quality">جودة الفيديو عند إيقاف الإضافة:</label>
+    <select id="ys-quality" class="ys-select">
+      <option value="preserve" id="ys-opt-preserve" selected>المحافظة على الجودة الحالية</option>
+      <option value="auto">تلقائي</option>
+      <option value="hd1080">1080p</option>
+      <option value="hd720">720p</option>
+      <option value="large">480p</option>
+      <option value="medium">360p</option>
+      <option value="small">240p</option>
+    </select>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <section class="ys-section ys-footer-section">
+    <div class="ys-footer-buttons">
+      <button class="ys-export-btn" id="ys-export-btn">تصدير الإحصائيات</button>
+      <span class="ys-shortcut">Alt+Shift+Y</span>
+    </div>
+    
+    <div class="ys-developer-info">
+      <div class="ys-dev-row">
+        <span>تطوير: <strong class="ys-dev-name">باسم مشالي</strong></span>
+        <a href="https://x.com/basem16" target="_blank" class="ys-dev-link ys-twitter-link" title="Twitter">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-inline-end: 2px;">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+          @basem16
+        </a>
+      </div>
+      <div class="ys-dev-row" style="margin-top: 4px;">
+        <a href="https://paypal.me/basem16" target="_blank" class="ys-dev-link ys-donate-link">
+          ☕ دعم الإضافة
+        </a>
+        <span class="ys-dev-divider">|</span>
+        <a href="https://saqqr.com" target="_blank" class="ys-dev-link ys-sponsor-link">
+          بدعم من الصقر للتسويق الرقمي
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

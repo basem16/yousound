@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Aytomath"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Lettourgia mono-echoy YouTube - Katharos ichos, miden spaatalio dedomenon."
+  },
+  "toggleCommand": {
+    "message": "Enalagi YouSound"
+  },
+  "appDesc": {
+    "message": "Katharos ichos. Miden spaatalio."
+  },
+  "activeTitle": {
+    "message": "YouSound Energo"
+  },
+  "activeDesc": {
+    "message": "Mono ichos - Exoikonomisi dedomenon"
+  },
+  "noVideo": {
+    "message": "Den anaparagetai video"
+  },
+  "shortcut": {
+    "message": "Syntomefsi:"
+  },
+  "thisMonth": {
+    "message": "Afton ton mina"
+  },
+  "allTime": {
+    "message": "Panta"
+  },
+  "usedData": {
+    "message": "Dedomena pou chrisimopoiithikan"
+  },
+  "savedData": {
+    "message": "Exoikonomithe vs 720p"
+  },
+  "savingPercent": {
+    "message": "Exoikonomisi"
+  },
+  "listenedTime": {
+    "message": "Akoustike"
+  },
+  "activeTime": {
+    "message": "Energo"
+  },
+  "sleepTimer": {
+    "message": "Xronometritis ypnou"
+  },
+  "sleepTimerOff": {
+    "message": "Apenwrgmeno"
+  },
+  "sleepTimerActive": {
+    "message": "Xronometritis energos:"
+  },
+  "sleepTimerEnded": {
+    "message": "To YouSound anesteile tin anaparagogh"
+  },
+  "exportStats": {
+    "message": "Exagogh statistikon"
+  },
+  "pipBtn": {
+    "message": "Eikona se eikona"
+  },
+  "chapters": {
+    "message": "Kefalaio"
+  },
+  "volumeLabel": {
+    "message": "Entas"
+  },
+  "appearance": {
+    "message": "Emfanisi"
+  },
+  "backgroundType": {
+    "message": "Styl fonou"
+  },
+  "color": {
+    "message": "Klima"
+  },
+  "image": {
+    "message": "Eikona"
+  },
+  "presets": {
+    "message": "Proepilogi"
+  },
+  "customColor": {
+    "message": "Proswpiki chromatismos"
+  },
+  "imageUrl": {
+    "message": "URL eikonas"
+  },
+  "apply": {
+    "message": "Efarmogi"
+  },
+  "imageHint": {
+    "message": "Epikolliste apeutheias URL eikonas."
+  },
+  "restoreQualityLabel": {
+    "message": "Poiotita meta tin apenwrgopoisi:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Ypostirjxi"
+  }
+}

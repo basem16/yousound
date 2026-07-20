@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Atanomaat"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Chpho Thiang Mode - Siang borrisuddhi, sua khomul zeeo."
+  },
+  "toggleCommand": {
+    "message": "Tamuangkan YouSound"
+  },
+  "appDesc": {
+    "message": "Siang Borrisuddhi. Sua Khomul Zeeo."
+  },
+  "activeTitle": {
+    "message": "YouSound Thamngaan"
+  },
+  "activeDesc": {
+    "message": "Chpho Siang - Prtyud Khomul"
+  },
+  "noVideo": {
+    "message": "Mai Mi Video Kamlang Len"
+  },
+  "shortcut": {
+    "message": "Shortcut:"
+  },
+  "thisMonth": {
+    "message": "Duan Nee"
+  },
+  "allTime": {
+    "message": "Thuk Wela"
+  },
+  "usedData": {
+    "message": "Khomul Thi Chai"
+  },
+  "savedData": {
+    "message": "Prtyud Priantiap 720p"
+  },
+  "savingPercent": {
+    "message": "Prtyud"
+  },
+  "listenedTime": {
+    "message": "Fang Laew"
+  },
+  "activeTime": {
+    "message": "Thamngaan"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Pid"
+  },
+  "sleepTimerActive": {
+    "message": "Timer Thamngaan:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound Yud Len Laew"
+  },
+  "exportStats": {
+    "message": "Song Auk Statistik"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Bot"
+  },
+  "volumeLabel": {
+    "message": "Siang"
+  },
+  "appearance": {
+    "message": "Naahtaa"
+  },
+  "backgroundType": {
+    "message": "Phuenthian"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Ruup"
+  },
+  "presets": {
+    "message": "Khaa Ton"
+  },
+  "customColor": {
+    "message": "See Suan Tua"
+  },
+  "imageUrl": {
+    "message": "URL Ruup"
+  },
+  "apply": {
+    "message": "Chai"
+  },
+  "imageHint": {
+    "message": "Waang URL Ruup Trong."
+  },
+  "restoreQualityLabel": {
+    "message": "Khunnaphab Lang Pid:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Chuay"
+  }
+}

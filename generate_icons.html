@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>YouSound Icon Generator</title>
+<style>
+  body { background: #0D0D1A; color: #fff; font-family: monospace; padding: 20px; }
+  canvas { margin: 8px; border: 1px solid #6C3AE8; }
+  button { background: linear-gradient(90deg,#6C3AE8,#FF4F9B); color:#fff; border:none; padding:12px 24px; border-radius:8px; cursor:pointer; font-size:14px; margin-top:16px; }
+  .row { display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+  p { color: #8B5CF6; margin: 8px 0 4px; }
+</style>
+</head>
+<body>
+<h2 style="color:#8B5CF6">YouSound Icon Generator</h2>
+<div id="canvases"></div>
+<button onclick="downloadAll()">⬇ Download All Icons</button>
+<p id="status"></p>
+
+<script>
+const sizes = [16, 32, 48, 128];
+const canvases = {};
+
+function drawIcon(size) {
+  const canvas = document.createElement('canvas');
+  canvas.width = size;
+  canvas.height = size;
+  canvas.title = `icon${size}.png`;
+  const ctx = canvas.getContext('2d');
+  const cx = size / 2, cy = size / 2, r = size / 2 - 0.5;
+
+  // === Background: dark circle with purple-magenta gradient ===
+  const bgGrad = ctx.createLinearGradient(0, 0, size, size);
+  bgGrad.addColorStop(0, '#0D0D1A');
+  bgGrad.addColorStop(0.5, '#1a0f2e');
+  bgGrad.addColorStop(1, '#2d1a5e');
+  ctx.beginPath();
+  ctx.arc(cx, cy, r, 0, Math.PI * 2);
+  ctx.fillStyle = bgGrad;
+  ctx.fill();
+
+  // === 5 sound bars shaped like a Y ===
+  // Heights as fractions of icon size: [short, tall, medium, tall, short]
+  const rawHeights = [0.42, 0.70, 0.50, 0.70, 0.42];
+  const barCount = 5;
+  
+  // Proportional sizing
+  const barW = Math.max(2, Math.round(size * 0.085));
+  const gap   = Math.max(1, Math.round(size * 0.045));
+  const totalW = barCount * barW + (barCount - 1) * gap;
+  let x = cx - totalW / 2;
+
+  const barGrad = ctx.createLinearGradient(0, 0, 0, size);
+  barGrad.addColorStop(0, '#FF4F9B');
+  barGrad.addColorStop(1, '#6C3AE8');
+
+  rawHeights.forEach((h) => {
+    const barH = Math.round(size * h * 0.62);
+    const y = cy - barH / 2 + size * 0.04;
+    const rr = Math.min(barW / 2, Math.max(2, size * 0.04));
+
+    ctx.fillStyle = barGrad;
+    ctx.beginPath();
+    if (ctx.roundRect) {
+      ctx.roundRect(x, y, barW, barH, rr);
+    } else {
+      // Fallback for older browsers
+      ctx.rect(x, y, barW, barH);
+    }
+    ctx.fill();
+    x += barW + gap;
+  });
+
+  return canvas;
+}
+
+// Render all sizes
+window.onload = () => {
+  const container = document.getElementById('canvases');
+  sizes.forEach(size => {
+    const c = drawIcon(size);
+    canvases[size] = c;
+    const p = document.createElement('p');
+    p.textContent = `${size}×${size}`;
+    container.appendChild(p);
+    container.appendChild(c);
+  });
+  document.getElementById('status').textContent = 'Icons rendered. Click Download to save them, then place in icons/ folder.';
+};
+
+function downloadAll() {
+  sizes.forEach(size => {
+    const canvas = canvases[size];
+    const link = document.createElement('a');
+    link.download = `icon${size}.png`;
+    link.href = canvas.toDataURL('image/png');
+    link.click();
+  });
+}
+</script>
+</body>
+</html>

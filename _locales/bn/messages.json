@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Swonchalit"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Kebol Audio Mode - Bishuddha audio, shunyo data noshto."
+  },
+  "toggleCommand": {
+    "message": "YouSound toggle korun"
+  },
+  "appDesc": {
+    "message": "Bishuddha Audio. Shunyo Noshto."
+  },
+  "activeTitle": {
+    "message": "YouSound Sakriyo"
+  },
+  "activeDesc": {
+    "message": "Kebol audio - Data sanchoy"
+  },
+  "noVideo": {
+    "message": "Kono video chaltey nei"
+  },
+  "shortcut": {
+    "message": "Shortcut:"
+  },
+  "thisMonth": {
+    "message": "Ei Mashe"
+  },
+  "allTime": {
+    "message": "Sob Somoy"
+  },
+  "usedData": {
+    "message": "Byabohrito data"
+  },
+  "savedData": {
+    "message": "720p er biporite sanchoy"
+  },
+  "savingPercent": {
+    "message": "Sanchoy"
+  },
+  "listenedTime": {
+    "message": "Shona hoyeche"
+  },
+  "activeTime": {
+    "message": "Sakriyo"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Bondho"
+  },
+  "sleepTimerActive": {
+    "message": "Timer choltey aache:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound playback thamiyeche"
+  },
+  "exportStats": {
+    "message": "Tonko export korun"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Adhyay"
+  },
+  "volumeLabel": {
+    "message": "Shobdo"
+  },
+  "appearance": {
+    "message": "Roop"
+  },
+  "backgroundType": {
+    "message": "Background Style"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Chhobi"
+  },
+  "presets": {
+    "message": "Preset"
+  },
+  "customColor": {
+    "message": "Custom Rong"
+  },
+  "imageUrl": {
+    "message": "Chhobi URL"
+  },
+  "apply": {
+    "message": "Proyog Korun"
+  },
+  "imageHint": {
+    "message": "Seedha chhobi URL peshte korun."
+  },
+  "restoreQualityLabel": {
+    "message": "Bondh korar por quality:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Sahayota"
+  }
+}

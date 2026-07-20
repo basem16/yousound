@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube bara-ljud-lage - Rent ljud, noll datasvinn."
+  },
+  "toggleCommand": {
+    "message": "Vaxla YouSound"
+  },
+  "appDesc": {
+    "message": "Rent ljud. Noll sloseri."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktiv"
+  },
+  "activeDesc": {
+    "message": "Endast ljud - Spara data"
+  },
+  "noVideo": {
+    "message": "Ingen video spelas"
+  },
+  "shortcut": {
+    "message": "Genvag:"
+  },
+  "thisMonth": {
+    "message": "Denna maned"
+  },
+  "allTime": {
+    "message": "Alltid"
+  },
+  "usedData": {
+    "message": "Anvand data"
+  },
+  "savedData": {
+    "message": "Sparat vs 720p"
+  },
+  "savingPercent": {
+    "message": "Besparing"
+  },
+  "listenedTime": {
+    "message": "Lyssnat"
+  },
+  "activeTime": {
+    "message": "Aktiv"
+  },
+  "sleepTimer": {
+    "message": "Sovntimer"
+  },
+  "sleepTimerOff": {
+    "message": "Av"
+  },
+  "sleepTimerActive": {
+    "message": "Timer aktiv:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound pausade uppspelningen"
+  },
+  "exportStats": {
+    "message": "Exportera statistik"
+  },
+  "pipBtn": {
+    "message": "Bild i bild"
+  },
+  "chapters": {
+    "message": "Kapitel"
+  },
+  "volumeLabel": {
+    "message": "Volym"
+  },
+  "appearance": {
+    "message": "Utseende"
+  },
+  "backgroundType": {
+    "message": "Bakgrundsstil"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Bild"
+  },
+  "presets": {
+    "message": "Forinställningar"
+  },
+  "customColor": {
+    "message": "Anpassad farg"
+  },
+  "imageUrl": {
+    "message": "Bild-URL"
+  },
+  "apply": {
+    "message": "Tillamp"
+  },
+  "imageHint": {
+    "message": "Klistra in en direkt bilde-URL."
+  },
+  "restoreQualityLabel": {
+    "message": "Kvalitet efter avaktivering:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Support"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "المحافظة على الجودة الحالية"
+  },
+  "openYouTube": {
+    "message": "الانتقال إلى يوتيوب"
+  },
+  "qualityAuto": {
+    "message": "تلقائي"
+  },
+  "savedThisVideo": {
+    "message": "تم توفير هذا المقطع:"
+  },
+  "disableAudioMode": {
+    "message": "إيقاف وضع الصوت"
+  },
+  "realTimeSaving": {
+    "message": "توفير حقيقي للبيانات"
+  },
+  "appName": {
+    "message": "يوساوند - وضع تشغيل يوتيوب صوت فقط"
+  },
+  "extDescription": {
+    "message": "وضع يوتيوب صوت فقط — صوت نقي، بلا هدر. مرئي ذكي، مؤقت نوم، والمزيد."
+  },
+  "toggleCommand": {
+    "message": "تفعيل/إيقاف يوساوند"
+  },
+  "appDesc": {
+    "message": "صوت نقي. بلا هدر."
+  },
+  "activeTitle": {
+    "message": "يوساوند مفعَّل"
+  },
+  "activeDesc": {
+    "message": "وضع يوتيوب صوت فقط · توفير البيانات"
+  },
+  "noVideo": {
+    "message": "لا يوجد فيديو"
+  },
+  "shortcut": {
+    "message": "الاختصار:"
+  },
+  "thisMonth": {
+    "message": "هذا الشهر"
+  },
+  "allTime": {
+    "message": "كل الوقت"
+  },
+  "usedData": {
+    "message": "البيانات المستخدمة"
+  },
+  "savedData": {
+    "message": "الموفَّر مقابل 720p"
+  },
+  "savingPercent": {
+    "message": "نسبة التوفير"
+  },
+  "listenedTime": {
+    "message": "وقت الاستماع"
+  },
+  "activeTime": {
+    "message": "وقت التشغيل"
+  },
+  "sleepTimer": {
+    "message": "مؤقت النوم"
+  },
+  "sleepTimerOff": {
+    "message": "إيقاف"
+  },
+  "sleepTimerActive": {
+    "message": "المؤقت نشط:"
+  },
+  "sleepTimerEnded": {
+    "message": "يوساوند أوقف تشغيل يوتيوب"
+  },
+  "exportStats": {
+    "message": "تصدير الإحصائيات"
+  },
+  "pipBtn": {
+    "message": "صورة داخل صورة"
+  },
+  "chapters": {
+    "message": "الفصول"
+  },
+  "volumeLabel": {
+    "message": "مستوى الصوت"
+  },
+  "appearance": {
+    "message": "المظهر"
+  },
+  "backgroundType": {
+    "message": "نمط الخلفية"
+  },
+  "color": {
+    "message": "تدرج"
+  },
+  "image": {
+    "message": "صورة"
+  },
+  "presets": {
+    "message": "مسبقة التصميم"
+  },
+  "customColor": {
+    "message": "لون مخصص"
+  },
+  "imageUrl": {
+    "message": "رابط الصورة"
+  },
+  "apply": {
+    "message": "تطبيق"
+  },
+  "imageHint": {
+    "message": "الصق رابطًا مباشرًا لصورة."
+  },
+  "restoreQualityLabel": {
+    "message": "الجودة بعد الإيقاف:"
+  },
+  "developedBy": {
+    "message": "يوساوند"
+  },
+  "support": {
+    "message": "الدعم"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Jadong"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Audio Only Mode - Sunsuhal odio, deitonanbi zero."
+  },
+  "toggleCommand": {
+    "message": "YouTube jeonjwan"
+  },
+  "appDesc": {
+    "message": "Sunsuhal Odio. Nangbi Eobtda."
+  },
+  "activeTitle": {
+    "message": "YouSound Hwalseonghwa"
+  },
+  "activeDesc": {
+    "message": "Odio Jeongyong - Deito Jeollyak"
+  },
+  "noVideo": {
+    "message": "Jaesaeng Jungiin Dongyyoung Eobtda"
+  },
+  "shortcut": {
+    "message": "Danukki:"
+  },
+  "thisMonth": {
+    "message": "Igeo Dal"
+  },
+  "allTime": {
+    "message": "Jeon Gigan"
+  },
+  "usedData": {
+    "message": "Sayongdoen Deito"
+  },
+  "savedData": {
+    "message": "720p Daebiyeo Jeollyak"
+  },
+  "savingPercent": {
+    "message": "Jeollyak"
+  },
+  "listenedTime": {
+    "message": "Cheongu Sigan"
+  },
+  "activeTime": {
+    "message": "Hwalseong Sigan"
+  },
+  "sleepTimer": {
+    "message": "Suyeon Taimeo"
+  },
+  "sleepTimerOff": {
+    "message": "Kkeugi"
+  },
+  "sleepTimerActive": {
+    "message": "Taimeo Hwalseoong:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound i jaesaeng eul iisi jeongji haet seumnida"
+  },
+  "exportStats": {
+    "message": "Tonggyae Naeonaegi"
+  },
+  "pipBtn": {
+    "message": "Hwamyeon Sog Hwamyeon"
+  },
+  "chapters": {
+    "message": "Chaepteoh"
+  },
+  "volumeLabel": {
+    "message": "Bolyum"
+  },
+  "appearance": {
+    "message": "Oeggwan"
+  },
+  "backgroundType": {
+    "message": "Baegyeong Seutyail"
+  },
+  "color": {
+    "message": "Geuladeiasyon"
+  },
+  "image": {
+    "message": "Imiji"
+  },
+  "presets": {
+    "message": "Peuriset"
+  },
+  "customColor": {
+    "message": "Sayongjia Saeggyeong"
+  },
+  "imageUrl": {
+    "message": "Imiji URL"
+  },
+  "apply": {
+    "message": "Jeok Yong"
+  },
+  "imageHint": {
+    "message": "Jikjeob Imiji URL Bullyeonoeko."
+  },
+  "restoreQualityLabel": {
+    "message": "Kkum Ihu Pum Jil:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Jiwon"
+  }
+}

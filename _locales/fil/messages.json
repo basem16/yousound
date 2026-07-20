@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Audio Only Mode - Purong audio, walang aksaya."
+  },
+  "toggleCommand": {
+    "message": "I-toggle ang YouSound"
+  },
+  "appDesc": {
+    "message": "Purong Audio. Walang Aksaya."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktibo"
+  },
+  "activeDesc": {
+    "message": "Audio lamang - Nakatipid ng data"
+  },
+  "noVideo": {
+    "message": "Walang Video na Nagpe-play"
+  },
+  "shortcut": {
+    "message": "Shortcut:"
+  },
+  "thisMonth": {
+    "message": "Ngayong Buwan"
+  },
+  "allTime": {
+    "message": "Lahat ng Oras"
+  },
+  "usedData": {
+    "message": "Data na Ginamit"
+  },
+  "savedData": {
+    "message": "Natipid vs 720p"
+  },
+  "savingPercent": {
+    "message": "Natipid"
+  },
+  "listenedTime": {
+    "message": "Nakinig"
+  },
+  "activeTime": {
+    "message": "Aktibo"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Naka-off"
+  },
+  "sleepTimerActive": {
+    "message": "Timer aktibo:"
+  },
+  "sleepTimerEnded": {
+    "message": "Ni-pause ng YouSound ang playback"
+  },
+  "exportStats": {
+    "message": "I-export ang Stats"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Mga Kabanata"
+  },
+  "volumeLabel": {
+    "message": "Volume"
+  },
+  "appearance": {
+    "message": "Hitsura"
+  },
+  "backgroundType": {
+    "message": "Estilo ng Background"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Larawan"
+  },
+  "presets": {
+    "message": "Mga Preset"
+  },
+  "customColor": {
+    "message": "Custom na Kulay"
+  },
+  "imageUrl": {
+    "message": "URL ng Larawan"
+  },
+  "apply": {
+    "message": "Ilapat"
+  },
+  "imageHint": {
+    "message": "I-paste ang direktang URL ng larawan."
+  },
+  "restoreQualityLabel": {
+    "message": "Kalidad pagkatapos i-off:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Suporta"
+  }
+}

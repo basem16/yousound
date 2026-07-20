@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Rezim jen-zvuk YouTube - Cisty zvuk, nulove plytvani daty."
+  },
+  "toggleCommand": {
+    "message": "Prepnout YouSound"
+  },
+  "appDesc": {
+    "message": "Cisty zvuk. Nulove plytvani."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktivni"
+  },
+  "activeDesc": {
+    "message": "Pouze zvuk - Uspora dat"
+  },
+  "noVideo": {
+    "message": "Ziadne video se neprehrava"
+  },
+  "shortcut": {
+    "message": "Zkratka:"
+  },
+  "thisMonth": {
+    "message": "Tento mesic"
+  },
+  "allTime": {
+    "message": "Vzdycky"
+  },
+  "usedData": {
+    "message": "Pouzita data"
+  },
+  "savedData": {
+    "message": "Usetrine vs 720p"
+  },
+  "savingPercent": {
+    "message": "Uspora"
+  },
+  "listenedTime": {
+    "message": "Poslouchano"
+  },
+  "activeTime": {
+    "message": "Aktivni"
+  },
+  "sleepTimer": {
+    "message": "Casovac spani"
+  },
+  "sleepTimerOff": {
+    "message": "Vypnuto"
+  },
+  "sleepTimerActive": {
+    "message": "Casovac aktivni:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound pozastavil prehravani"
+  },
+  "exportStats": {
+    "message": "Exportovat statistiky"
+  },
+  "pipBtn": {
+    "message": "Obraz v obraze"
+  },
+  "chapters": {
+    "message": "Kapitoly"
+  },
+  "volumeLabel": {
+    "message": "Hlasitost"
+  },
+  "appearance": {
+    "message": "Vzhled"
+  },
+  "backgroundType": {
+    "message": "Styl pozadi"
+  },
+  "color": {
+    "message": "Prechodova barva"
+  },
+  "image": {
+    "message": "Obrazek"
+  },
+  "presets": {
+    "message": "Predvolby"
+  },
+  "customColor": {
+    "message": "Vlastni farba"
+  },
+  "imageUrl": {
+    "message": "URL obrazku"
+  },
+  "apply": {
+    "message": "Pouzit"
+  },
+  "imageHint": {
+    "message": "Vlozit prime URL obrazku."
+  },
+  "restoreQualityLabel": {
+    "message": "Kvalita po vypnuti:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Podpora"
+  }
+}

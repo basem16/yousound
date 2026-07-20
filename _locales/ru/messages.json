@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Avto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Rezhim tolko-zvuka YouTube - Chisty zvuk, nol trafika."
+  },
+  "toggleCommand": {
+    "message": "Pereklyuchit YouSound"
+  },
+  "appDesc": {
+    "message": "Chisty zvuk. Nol trafika."
+  },
+  "activeTitle": {
+    "message": "YouSound aktiven"
+  },
+  "activeDesc": {
+    "message": "Tolko audio - Ekonomiya dannyh"
+  },
+  "noVideo": {
+    "message": "Video ne vosproizvoditsya"
+  },
+  "shortcut": {
+    "message": "Yarlik:"
+  },
+  "thisMonth": {
+    "message": "Etot mesyac"
+  },
+  "allTime": {
+    "message": "Vsyo vremya"
+  },
+  "usedData": {
+    "message": "Ispolzovano"
+  },
+  "savedData": {
+    "message": "Sekonomleno vs 720p"
+  },
+  "savingPercent": {
+    "message": "Ekonomiya"
+  },
+  "listenedTime": {
+    "message": "Proslushano"
+  },
+  "activeTime": {
+    "message": "Aktivno"
+  },
+  "sleepTimer": {
+    "message": "Taymer sna"
+  },
+  "sleepTimerOff": {
+    "message": "Vykl"
+  },
+  "sleepTimerActive": {
+    "message": "Taymer aktiven:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound postavil na pauzu"
+  },
+  "exportStats": {
+    "message": "Eksport statistiki"
+  },
+  "pipBtn": {
+    "message": "Kartinka v kartinke"
+  },
+  "chapters": {
+    "message": "Glavy"
+  },
+  "volumeLabel": {
+    "message": "Gromkost"
+  },
+  "appearance": {
+    "message": "Vneshny vid"
+  },
+  "backgroundType": {
+    "message": "Stil fona"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Izobrazhenie"
+  },
+  "presets": {
+    "message": "Presety"
+  },
+  "customColor": {
+    "message": "Svoy cvet"
+  },
+  "imageUrl": {
+    "message": "URL izobrazheniya"
+  },
+  "apply": {
+    "message": "Primenit"
+  },
+  "imageHint": {
+    "message": "Vstavte pryamuyu ssylku na izobrazhenie."
+  },
+  "restoreQualityLabel": {
+    "message": "Kachestvo posle vyklyucheniya:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Podderzhka"
+  }
+}

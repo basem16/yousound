@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Tự động"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Chế độ Chỉ Âm Thanh YouTube - Âm thanh thuần khiết, không lãng phí dữ liệu."
+  },
+  "toggleCommand": {
+    "message": "Bật/tắt YouSound"
+  },
+  "appDesc": {
+    "message": "Âm thanh thuần khiết. Không lãng phí."
+  },
+  "activeTitle": {
+    "message": "YouSound Đang Hoạt Động"
+  },
+  "activeDesc": {
+    "message": "Chỉ âm thanh - Tiết kiệm dữ liệu"
+  },
+  "noVideo": {
+    "message": "Không có video đang phát"
+  },
+  "shortcut": {
+    "message": "Phím tắt:"
+  },
+  "thisMonth": {
+    "message": "Tháng này"
+  },
+  "allTime": {
+    "message": "Mọi lúc"
+  },
+  "usedData": {
+    "message": "Dữ liệu đã dùng"
+  },
+  "savedData": {
+    "message": "Đã tiết kiệm so với 720p"
+  },
+  "savingPercent": {
+    "message": "Tiết kiệm"
+  },
+  "listenedTime": {
+    "message": "Đã nghe"
+  },
+  "activeTime": {
+    "message": "Hoạt động"
+  },
+  "sleepTimer": {
+    "message": "Hẹn giờ ngủ"
+  },
+  "sleepTimerOff": {
+    "message": "Tắt"
+  },
+  "sleepTimerActive": {
+    "message": "Hẹn giờ đang chạy:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound đã tạm dừng phát"
+  },
+  "exportStats": {
+    "message": "Xuất thống kê"
+  },
+  "pipBtn": {
+    "message": "ảnh trong ảnh"
+  },
+  "chapters": {
+    "message": "Chương"
+  },
+  "volumeLabel": {
+    "message": "Âm lượng"
+  },
+  "appearance": {
+    "message": "Giao diện"
+  },
+  "backgroundType": {
+    "message": "Kiểu nền"
+  },
+  "color": {
+    "message": "Dải màu"
+  },
+  "image": {
+    "message": "Hình ảnh"
+  },
+  "presets": {
+    "message": "Cài đặt sẵn"
+  },
+  "customColor": {
+    "message": "Màu tùy chỉnh"
+  },
+  "imageUrl": {
+    "message": "URL hình ảnh"
+  },
+  "apply": {
+    "message": "Áp dụng"
+  },
+  "imageHint": {
+    "message": "Dán URL hình ảnh trực tiếp."
+  },
+  "restoreQualityLabel": {
+    "message": "Chất lượng sau khi tắt:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Hỗ trợ"
+  }
+}

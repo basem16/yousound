@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube tikai-audio rezims - Tira skana, nulle datu izskerdosanas."
+  },
+  "toggleCommand": {
+    "message": "Parters YouSound"
+  },
+  "appDesc": {
+    "message": "Tira skana. Nulle izskerdosanas."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktivs"
+  },
+  "activeDesc": {
+    "message": "Tikai skana - Datu ietaupijums"
+  },
+  "noVideo": {
+    "message": "Nav videoklipa kas tiek atskanots"
+  },
+  "shortcut": {
+    "message": "Isceltais:"
+  },
+  "thisMonth": {
+    "message": "So menesī"
+  },
+  "allTime": {
+    "message": "Vienmēr"
+  },
+  "usedData": {
+    "message": "Izmantotie dati"
+  },
+  "savedData": {
+    "message": "Ietaupits vs 720p"
+  },
+  "savingPercent": {
+    "message": "Ietaupijums"
+  },
+  "listenedTime": {
+    "message": "Noklausits"
+  },
+  "activeTime": {
+    "message": "Aktivs"
+  },
+  "sleepTimer": {
+    "message": "Miegataimers"
+  },
+  "sleepTimerOff": {
+    "message": "Izslgts"
+  },
+  "sleepTimerActive": {
+    "message": "Taimers aktivs:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound apturēja atskanošanu"
+  },
+  "exportStats": {
+    "message": "Eksportēt statistiku"
+  },
+  "pipBtn": {
+    "message": "Attēls attēla"
+  },
+  "chapters": {
+    "message": "Nodal as"
+  },
+  "volumeLabel": {
+    "message": "Skaļums"
+  },
+  "appearance": {
+    "message": "Izskats"
+  },
+  "backgroundType": {
+    "message": "Fona stils"
+  },
+  "color": {
+    "message": "Gradients"
+  },
+  "image": {
+    "message": "Attēls"
+  },
+  "presets": {
+    "message": "Iepriekšējie iestatijumi"
+  },
+  "customColor": {
+    "message": "Pielāgota krāsa"
+  },
+  "imageUrl": {
+    "message": "Attēla URL"
+  },
+  "apply": {
+    "message": "Lietot"
+  },
+  "imageHint": {
+    "message": "Ielimējiet tieso attēla URL."
+  },
+  "restoreQualityLabel": {
+    "message": "Kvalitāte pēc izslēγšanas:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Atbalsts"
+  }
+}

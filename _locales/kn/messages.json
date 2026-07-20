@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Swayam"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Mattu Audio Mode - Shuddha audio, shonya data naashti."
+  },
+  "toggleCommand": {
+    "message": "YouSound bagge haaku"
+  },
+  "appDesc": {
+    "message": "Shuddha Audio. Shonya Naashti."
+  },
+  "activeTitle": {
+    "message": "YouSound Chalavatide"
+  },
+  "activeDesc": {
+    "message": "Mattu audio - Data ulisuvike"
+  },
+  "noVideo": {
+    "message": "Yava Video Play Aaguttilla"
+  },
+  "shortcut": {
+    "message": "Shortcut:"
+  },
+  "thisMonth": {
+    "message": "Ee Tingalu"
+  },
+  "allTime": {
+    "message": "Yaavagalu"
+  },
+  "usedData": {
+    "message": "Upayogisida data"
+  },
+  "savedData": {
+    "message": "720p kante ulitu"
+  },
+  "savingPercent": {
+    "message": "Ulisuvike"
+  },
+  "listenedTime": {
+    "message": "Kelalaayditu"
+  },
+  "activeTime": {
+    "message": "Chalavatide"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Nilugolli"
+  },
+  "sleepTimerActive": {
+    "message": "Timer chalavatide:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound playback nilistu"
+  },
+  "exportStats": {
+    "message": "Sangakhye export maadu"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Adhyayagalu"
+  },
+  "volumeLabel": {
+    "message": "Volume"
+  },
+  "appearance": {
+    "message": "Vaignyaana"
+  },
+  "backgroundType": {
+    "message": "Paisal Shaeali"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Chitra"
+  },
+  "presets": {
+    "message": "Preset"
+  },
+  "customColor": {
+    "message": "Custom Banna"
+  },
+  "imageUrl": {
+    "message": "Chitra URL"
+  },
+  "apply": {
+    "message": "Maadu"
+  },
+  "imageHint": {
+    "message": "Nerithan chitra URL hapisu."
+  },
+  "restoreQualityLabel": {
+    "message": "Nilugollida mele tharam:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Sahaya"
+  }
+}

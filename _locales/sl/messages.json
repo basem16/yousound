@@ -1,0 +1,122 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Samodejno"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Nacin samo-zvok YouTube - Cist zvok, nic potratnosti podatkov."
+  },
+  "toggleCommand": {
+    "message": "Preklopi YouSound"
+  },
+  "appDesc": {
+    "message": "Cist zvok. Nic potratnosti."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktiven"
+  },
+  "activeDesc": {
+    "message": "Samo zvok - Prihranek podatkov"
+  },
+  "noVideo": {
+    "message": "Noben video se ne predvaja"
+  },
+  "shortcut": {
+    "message": "Bljiznjica:"
+  },
+  "thisMonth": {
+    "message": "Ta mesec"
+  },
+  "allTime": {
+    "message": "Vedno"
+  },
+  "usedData": {
+    "message": "Porabljeni podatki"
+  },
+  "savedData": {
+    "message": "Prihraneno vs 720p"
+  },
+  "savingPercent": {
+    "message": "Prihranek"
+  },
+  "listenedTime": {
+    "message": "Posluhano"
+  },
+  "activeTime": {
+    "message": "Aktivno"
+  },
+  "sleepTimer": {
+    "message": "Casovnik spanja"
+  },
+  "sleepTimerOff": {
+    "message": "Izklopljeno"
+  },
+  "sleepTimerActive": {
+    "message": "Casovnik aktiven:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound je zaustavil predvajanje"
+  },
+  "exportStats": {
+    "message": "Izvozi statistike"
+  },
+  "pipBtn": {
+    "message": "Slika v sliki"
+  },
+  "chapters": {
+    "message": "Poglavlja"
+  },
+  "volumeLabel": {
+    "message": "Glasnost"
+  },
+  "appearance": {
+    "message": "Videz"
+  },
+  "backgroundType": {
+    "message": "Slog ozadja"
+  },
+  "color": {
+    "message": "Prehod"
+  },
+  "image": {
+    "message": "Slika"
+  },
+  "presets": {
+    "message": "Prednastavitvet"
+  },
+  "customColor": {
+    "message": "Barva po meri"
+  },
+  "imageUrl": {
+    "message": "URL slike"
+  },
+  "apply": {
+    "message": "Uporabi"
+  },
+  "imageHint": {
+    "message": "Prilepite neposredni URL slike."
+  },
+  "restoreQualityLabel": {
+    "message": "Kakovost po izklopu:"
+  },
+  "developedBy": {
+    "message": "Podpora"
+  }
+}

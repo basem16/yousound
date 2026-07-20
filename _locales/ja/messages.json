@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Jidou"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Audio Only Mode - Junsui na onsei, data muda zero."
+  },
+  "toggleCommand": {
+    "message": "YouSound wo kirikae"
+  },
+  "appDesc": {
+    "message": "Junsui na onsei. Muda zero."
+  },
+  "activeTitle": {
+    "message": "YouSound yuukou"
+  },
+  "activeDesc": {
+    "message": "Audio no mi - Data setsuyaku"
+  },
+  "noVideo": {
+    "message": "Saiseichuu no douga nashi"
+  },
+  "shortcut": {
+    "message": "Shootokaatto:"
+  },
+  "thisMonth": {
+    "message": "Kongetsu"
+  },
+  "allTime": {
+    "message": "Zenki"
+  },
+  "usedData": {
+    "message": "Shiyo deeta"
+  },
+  "savedData": {
+    "message": "720p to no setsuyaku"
+  },
+  "savingPercent": {
+    "message": "Setsuyaku"
+  },
+  "listenedTime": {
+    "message": "Chooshuu jikan"
+  },
+  "activeTime": {
+    "message": "Akutibu jikan"
+  },
+  "sleepTimer": {
+    "message": "Suripitaima"
+  },
+  "sleepTimerOff": {
+    "message": "Ofu"
+  },
+  "sleepTimerActive": {
+    "message": "Taima kidoo chuu:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound ga saisei wo ichi ji teishi shimashita"
+  },
+  "exportStats": {
+    "message": "Toukei wo ekusupoto"
+  },
+  "pipBtn": {
+    "message": "Pikucha in Pikucha"
+  },
+  "chapters": {
+    "message": "Chaputaa"
+  },
+  "volumeLabel": {
+    "message": "Onryou"
+  },
+  "appearance": {
+    "message": "Gaikei"
+  },
+  "backgroundType": {
+    "message": "Haikei sutairu"
+  },
+  "color": {
+    "message": "Guradeeshon"
+  },
+  "image": {
+    "message": "Gazo"
+  },
+  "presets": {
+    "message": "Puri setto"
+  },
+  "customColor": {
+    "message": "Kasutamu karaa"
+  },
+  "imageUrl": {
+    "message": "Gazo URL"
+  },
+  "apply": {
+    "message": "Tekiyou"
+  },
+  "imageHint": {
+    "message": "Chokusetsu gazo URL wo nori tsuke te kudasai."
+  },
+  "restoreQualityLabel": {
+    "message": "Ofu ji no hinshitsu:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Sapoto"
+  }
+}

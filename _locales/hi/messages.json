@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Swachalit"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Keval Audio Mode - Shuddh audio, shunya data barbaadi."
+  },
+  "toggleCommand": {
+    "message": "YouSound toggle kare"
+  },
+  "appDesc": {
+    "message": "Shuddh Audio. Shunya Barbaadi."
+  },
+  "activeTitle": {
+    "message": "YouSound Sakriya"
+  },
+  "activeDesc": {
+    "message": "Keval audio - Data bachat"
+  },
+  "noVideo": {
+    "message": "Koi video nahi chal raha"
+  },
+  "shortcut": {
+    "message": "Shortcut:"
+  },
+  "thisMonth": {
+    "message": "Is Mahine"
+  },
+  "allTime": {
+    "message": "Sab Samay"
+  },
+  "usedData": {
+    "message": "Upayog kiya data"
+  },
+  "savedData": {
+    "message": "720p banaam bachaya"
+  },
+  "savingPercent": {
+    "message": "Bachat"
+  },
+  "listenedTime": {
+    "message": "Suna gaya"
+  },
+  "activeTime": {
+    "message": "Sakriya"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Band"
+  },
+  "sleepTimerActive": {
+    "message": "Timer chal raha:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound ne playback roka"
+  },
+  "exportStats": {
+    "message": "Aankade niyaat karein"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Adhyaay"
+  },
+  "volumeLabel": {
+    "message": "Volume"
+  },
+  "appearance": {
+    "message": "Swaroop"
+  },
+  "backgroundType": {
+    "message": "Prishthabhoomi Shaili"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Chitra"
+  },
+  "presets": {
+    "message": "Preset"
+  },
+  "customColor": {
+    "message": "Custom Rang"
+  },
+  "imageUrl": {
+    "message": "Chitra URL"
+  },
+  "apply": {
+    "message": "Laagoo Karein"
+  },
+  "imageHint": {
+    "message": "Seedha chitra URL chipkaen."
+  },
+  "restoreQualityLabel": {
+    "message": "Band karne ke baad gunvatta:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Sahayata"
+  }
+}

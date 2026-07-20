@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Svayam"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Maatram Audio Mode - Shuddha audio, soonyam data naashti."
+  },
+  "toggleCommand": {
+    "message": "YouSound maattuka"
+  },
+  "appDesc": {
+    "message": "Shuddha Audio. Soonyam Naashti."
+  },
+  "activeTitle": {
+    "message": "YouSound Pravarttikkunu"
+  },
+  "activeDesc": {
+    "message": "Maatram audio - Data laabham"
+  },
+  "noVideo": {
+    "message": "Video Onnume Kalikunilla"
+  },
+  "shortcut": {
+    "message": "Shortcut:"
+  },
+  "thisMonth": {
+    "message": "Ee Masam"
+  },
+  "allTime": {
+    "message": "Enthu Samayavum"
+  },
+  "usedData": {
+    "message": "Upayogiccha data"
+  },
+  "savedData": {
+    "message": "720p kante laabham"
+  },
+  "savingPercent": {
+    "message": "Laabham"
+  },
+  "listenedTime": {
+    "message": "Kettittu"
+  },
+  "activeTime": {
+    "message": "Pravarttikkunu"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Niryantrikka"
+  },
+  "sleepTimerActive": {
+    "message": "Timer pravarttikkunu:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound playback nirthti"
+  },
+  "exportStats": {
+    "message": "Pramaana export cheyyuka"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Adhyayangal"
+  },
+  "volumeLabel": {
+    "message": "Volume"
+  },
+  "appearance": {
+    "message": "Roopamaana"
+  },
+  "backgroundType": {
+    "message": "Paisal Shaeli"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Chithram"
+  },
+  "presets": {
+    "message": "Preset"
+  },
+  "customColor": {
+    "message": "Custom Niram"
+  },
+  "imageUrl": {
+    "message": "Chithram URL"
+  },
+  "apply": {
+    "message": "Cheyyuka"
+  },
+  "imageHint": {
+    "message": "Nerithan chithram URL iduka."
+  },
+  "restoreQualityLabel": {
+    "message": "Nirththiyathinu sesham tharam:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Sahayam"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Thanniyakki"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube Maatram Audio Mode - Thuya audio, shoonya data vanam."
+  },
+  "toggleCommand": {
+    "message": "YouSound mattru"
+  },
+  "appDesc": {
+    "message": "Thuya Audio. Shoonya Vanam."
+  },
+  "activeTitle": {
+    "message": "YouSound Iyangu kirathu"
+  },
+  "activeDesc": {
+    "message": "Maatram audio - Data mithippau"
+  },
+  "noVideo": {
+    "message": "Video Eluthum Play Aagavillai"
+  },
+  "shortcut": {
+    "message": "Kurunigal:"
+  },
+  "thisMonth": {
+    "message": "Ee Madham"
+  },
+  "allTime": {
+    "message": "Eppoduthum"
+  },
+  "usedData": {
+    "message": "Payan paduthiya data"
+  },
+  "savedData": {
+    "message": "720p vera mithippu"
+  },
+  "savingPercent": {
+    "message": "Mithippau"
+  },
+  "listenedTime": {
+    "message": "Kettagal"
+  },
+  "activeTime": {
+    "message": "Iyangu kirathu"
+  },
+  "sleepTimer": {
+    "message": "Sleep Timer"
+  },
+  "sleepTimerOff": {
+    "message": "Agapattu"
+  },
+  "sleepTimerActive": {
+    "message": "Timer iyangu kirathu:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound ilaippai nilaiththathu"
+  },
+  "exportStats": {
+    "message": "Angam Export Seiyungal"
+  },
+  "pipBtn": {
+    "message": "Picture in Picture"
+  },
+  "chapters": {
+    "message": "Adhyayangal"
+  },
+  "volumeLabel": {
+    "message": "Ozhai"
+  },
+  "appearance": {
+    "message": "Thoarivi"
+  },
+  "backgroundType": {
+    "message": "Paisal Nilai"
+  },
+  "color": {
+    "message": "Gradient"
+  },
+  "image": {
+    "message": "Padham"
+  },
+  "presets": {
+    "message": "Munnittaigal"
+  },
+  "customColor": {
+    "message": "Thozhilthu Niram"
+  },
+  "imageUrl": {
+    "message": "Padham URL"
+  },
+  "apply": {
+    "message": "Poruththu"
+  },
+  "imageHint": {
+    "message": "Nerithan padham URL otkugal."
+  },
+  "restoreQualityLabel": {
+    "message": "Agapattathirku pinn tharam:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Thunai"
+  }
+}

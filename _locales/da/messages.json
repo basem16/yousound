@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Auto"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube kun-lyd-tilstand - Ren lyd, nul dataspild."
+  },
+  "toggleCommand": {
+    "message": "Skift YouSound"
+  },
+  "appDesc": {
+    "message": "Ren lyd. Nul spild."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktiv"
+  },
+  "activeDesc": {
+    "message": "Kun lyd - Spar data"
+  },
+  "noVideo": {
+    "message": "Ingen video afspilles"
+  },
+  "shortcut": {
+    "message": "Genvej:"
+  },
+  "thisMonth": {
+    "message": "Denne maned"
+  },
+  "allTime": {
+    "message": "Altid"
+  },
+  "usedData": {
+    "message": "Data brugt"
+  },
+  "savedData": {
+    "message": "Sparet vs 720p"
+  },
+  "savingPercent": {
+    "message": "Sparet"
+  },
+  "listenedTime": {
+    "message": "Lyttet"
+  },
+  "activeTime": {
+    "message": "Aktiv"
+  },
+  "sleepTimer": {
+    "message": "Sovntimer"
+  },
+  "sleepTimerOff": {
+    "message": "Fra"
+  },
+  "sleepTimerActive": {
+    "message": "Timer active:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound satte afspilningen pa pause"
+  },
+  "exportStats": {
+    "message": "Eksporter statistik"
+  },
+  "pipBtn": {
+    "message": "Billede i billede"
+  },
+  "chapters": {
+    "message": "Kapitler"
+  },
+  "volumeLabel": {
+    "message": "Lydstyrke"
+  },
+  "appearance": {
+    "message": "Udseende"
+  },
+  "backgroundType": {
+    "message": "Baggrundstype"
+  },
+  "color": {
+    "message": "Overgang"
+  },
+  "image": {
+    "message": "Billede"
+  },
+  "presets": {
+    "message": "Forudindstillinger"
+  },
+  "customColor": {
+    "message": "Brugerdefineret farve"
+  },
+  "imageUrl": {
+    "message": "Billed-URL"
+  },
+  "apply": {
+    "message": "Anvend"
+  },
+  "imageHint": {
+    "message": "Indsaet en direkte billed-URL."
+  },
+  "restoreQualityLabel": {
+    "message": "Kvalitet efter deaktivering:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Support"
+  }
+}

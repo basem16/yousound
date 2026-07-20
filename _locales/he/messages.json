@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Otomati"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "Matzav shma bilvad b-YouTube - Shma tahor, efes bizbutz netunim."
+  },
+  "toggleCommand": {
+    "message": "Hafal/Batel YouSound"
+  },
+  "appDesc": {
+    "message": "Shma tahor. Efes bizbutz."
+  },
+  "activeTitle": {
+    "message": "YouSound Pa'il"
+  },
+  "activeDesc": {
+    "message": "Matzav shma bilvad - Chisakhon b'netunim"
+  },
+  "noVideo": {
+    "message": "Ein seret mitna'gen"
+  },
+  "shortcut": {
+    "message": "Kitzur:"
+  },
+  "thisMonth": {
+    "message": "Ha'Chodesh"
+  },
+  "allTime": {
+    "message": "Kol Hazman"
+  },
+  "usedData": {
+    "message": "Netunim b'shimush"
+  },
+  "savedData": {
+    "message": "Chisakhon mul 720p"
+  },
+  "savingPercent": {
+    "message": "Chisakhon"
+  },
+  "listenedTime": {
+    "message": "Hukash"
+  },
+  "activeTime": {
+    "message": "Pa'il"
+  },
+  "sleepTimer": {
+    "message": "Taymer shina"
+  },
+  "sleepTimerOff": {
+    "message": "Kavuy"
+  },
+  "sleepTimerActive": {
+    "message": "Taymer pa'il:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound hishe et hahafala"
+  },
+  "exportStats": {
+    "message": "Yatze statistikot"
+  },
+  "pipBtn": {
+    "message": "Tmuna b'tmuna"
+  },
+  "chapters": {
+    "message": "Prakim"
+  },
+  "volumeLabel": {
+    "message": "Ozem kol"
+  },
+  "appearance": {
+    "message": "Mara"
+  },
+  "backgroundType": {
+    "message": "Signon reka"
+  },
+  "color": {
+    "message": "Gradiant"
+  },
+  "image": {
+    "message": "Tmuna"
+  },
+  "presets": {
+    "message": "Hagdarot kvu'ot"
+  },
+  "customColor": {
+    "message": "Tzeva mutar'em ishit"
+  },
+  "imageUrl": {
+    "message": "Kitovet URL shel tmuna"
+  },
+  "apply": {
+    "message": "Hachel"
+  },
+  "imageHint": {
+    "message": "Hadvek kitovet URL yeshira l'tmuna."
+  },
+  "restoreQualityLabel": {
+    "message": "Eichut akhar kivuy:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Tmicha"
+  }
+}

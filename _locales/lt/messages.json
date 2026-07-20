@@ -1,0 +1,125 @@
+{
+  "keepCurrentQuality": {
+    "message": "Keep current quality"
+  },
+  "openYouTube": {
+    "message": "Open YouTube"
+  },
+  "qualityAuto": {
+    "message": "Automatinis"
+  },
+  "savedThisVideo": {
+    "message": "Saved this video:"
+  },
+  "disableAudioMode": {
+    "message": "Disable Audio Mode"
+  },
+  "realTimeSaving": {
+    "message": "Real-time Data Saving"
+  },
+  "appName": {
+    "message": "YouSound - YouTube Audio Only Mode"
+  },
+  "extDescription": {
+    "message": "YouTube tik-garso rezimas - Grynas garsas, nulis duomenu eikvojimo."
+  },
+  "toggleCommand": {
+    "message": "Jjungti/isjungti YouSound"
+  },
+  "appDesc": {
+    "message": "Grynas garsas. Nulis eikvojimo."
+  },
+  "activeTitle": {
+    "message": "YouSound Aktyvus"
+  },
+  "activeDesc": {
+    "message": "Tik garsas - Duomenu taupymas"
+  },
+  "noVideo": {
+    "message": "Nera grojiamo vaizdo iraso"
+  },
+  "shortcut": {
+    "message": "Spartusis klavisas:"
+  },
+  "thisMonth": {
+    "message": "Si menesi"
+  },
+  "allTime": {
+    "message": "Visada"
+  },
+  "usedData": {
+    "message": "Naudoti duomenys"
+  },
+  "savedData": {
+    "message": "Sutaupyta vs 720p"
+  },
+  "savingPercent": {
+    "message": "Taupymas"
+  },
+  "listenedTime": {
+    "message": "Klausyta"
+  },
+  "activeTime": {
+    "message": "Aktyvus"
+  },
+  "sleepTimer": {
+    "message": "Miego laikmatis"
+  },
+  "sleepTimerOff": {
+    "message": "Isjungta"
+  },
+  "sleepTimerActive": {
+    "message": "Laikmatis aktyvus:"
+  },
+  "sleepTimerEnded": {
+    "message": "YouSound pristabde grojima"
+  },
+  "exportStats": {
+    "message": "Eksportuoti statistika"
+  },
+  "pipBtn": {
+    "message": "Vaizdas vaizde"
+  },
+  "chapters": {
+    "message": "Skyriai"
+  },
+  "volumeLabel": {
+    "message": "Garsumas"
+  },
+  "appearance": {
+    "message": "Isvaizda"
+  },
+  "backgroundType": {
+    "message": "Fono stilius"
+  },
+  "color": {
+    "message": "Gradientas"
+  },
+  "image": {
+    "message": "Vaizdas"
+  },
+  "presets": {
+    "message": "Isankstiniai nustatymai"
+  },
+  "customColor": {
+    "message": "Tinkinamoji spalva"
+  },
+  "imageUrl": {
+    "message": "Vaizdo URL"
+  },
+  "apply": {
+    "message": "Taikyti"
+  },
+  "imageHint": {
+    "message": "Iklijuokite tiesiogini vaizdo URL."
+  },
+  "restoreQualityLabel": {
+    "message": "Kokybe po isjungimo:"
+  },
+  "developedBy": {
+    "message": "YouSound"
+  },
+  "support": {
+    "message": "Palaikymas"
+  }
+}
