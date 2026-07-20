@@ -18,4 +18,5 @@ The extension requests only the minimum necessary permissions to function locall
 
 ## 4. Contact Us
 If you have any questions about this Privacy Policy, you can reach us at:
-Support Email: support@saqqr.com
+Support Email: basem@dr.com
+
