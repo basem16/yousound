@@ -179,6 +179,15 @@ function applyLanguage() {
   }
   
   setText('ys-export-btn', t('exportStats') || (isAr ? 'تصدير الإحصائيات' : 'Export Stats'));
+
+  // Footer — developer credit localized per language, name always in Latin script
+  const devLabel = $('ys-dev-label');
+  if (devLabel) {
+    const devText = t('developedBy') || 'Developed by: Basem Meshali';
+    devLabel.innerHTML = devText.replace('Basem Meshali', '<strong class="ys-dev-name">Basem Meshali</strong>');
+  }
+  setText('ys-support-btn',  t('supportBtn')  || (isAr ? '☕ دعم الإضافة' : '☕ Support Extension'));
+  setText('ys-sponsor-btn',  t('sponsorBtn')  || (isAr ? 'بدعم من الصقر للتسويق الرقمي والبرمجيات' : 'Supported by Saqqr Digital Marketing & Software'));
 }
 
 function setText(id, txt) {
@@ -337,9 +346,7 @@ function updatePlayerUI(state) {
     speedSel.value = String(state.playbackRate);
   }
 
-  // Saving badge
-  const badge = $('ys-saving-badge');
-  if (badge) badge.textContent = '~98% توفير';
+  // Saving badge is updated dynamically in refreshStats() from real data
 }
 
 function updateVolIcon(vol) {

@@ -1,4 +1,4 @@
-/* YouTube Audio Mode - Overlay Styles */
+/* YouSound — overlay.css  v3.6.0 */
 @font-face {
   font-family: "Cairo";
   src: url("chrome-extension://__MSG_@@extension_id__/fonts/Cairo-Variable.ttf")
@@ -7,315 +7,345 @@
   font-style: normal;
 }
 
+/* =====================================================
+   Base overlay — fills the entire #movie_player area
+   ===================================================== */
 #youtube-audio-mode-overlay {
   position: absolute !important;
-  top: 0 !important;
-  left: 0 !important;
-  right: 0 !important;
-  bottom: 0 !important;
+  inset: 0 !important;
   width: 100% !important;
   height: 100% !important;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  z-index: 1;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  z-index: 1; /* Low enough to sit below YouTube's controls (.ytp-chrome-bottom ~35, .ytp-popup ~60) */
-  color: white;
   margin: 0 !important;
   padding: 0 !important;
-  transition: background 0.5s ease;
-  font-family: "Cairo", sans-serif !important;
-  pointer-events: none; /* Allow clicks to pass through to YouTube controls */
+  color: #fff;
+  font-family: "Cairo", "Segoe UI", sans-serif !important;
+
+  /* Default: premium dark glassmorphic */
+  background: radial-gradient(ellipse at 30% 40%, rgba(108, 58, 232, 0.35) 0%, transparent 60%),
+              radial-gradient(ellipse at 70% 60%, rgba(0, 200, 160, 0.2) 0%, transparent 60%),
+              linear-gradient(160deg, #0a0e1a 0%, #0d1225 50%, #080c18 100%) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  pointer-events: auto !important;
+  transition: background 0.4s ease;
+  overflow: hidden;
+}
+
+/* When user picks a custom solid/gradient colour */
+#youtube-audio-mode-overlay[style*="background"] {
+  /* User-set background wins — we just ensure readability */
+}
+
+/* Ambient glow orbs */
+#youtube-audio-mode-overlay::before,
+#youtube-audio-mode-overlay::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: orb-drift 8s ease-in-out infinite alternate;
+}
+#youtube-audio-mode-overlay::before {
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(108, 58, 232, 0.25) 0%, transparent 70%);
+  top: -60px; left: -60px;
+}
+#youtube-audio-mode-overlay::after {
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, rgba(0, 229, 160, 0.2) 0%, transparent 70%);
+  bottom: -40px; right: -40px;
+  animation-delay: -4s;
 }
 
 #youtube-audio-mode-overlay[dir="rtl"] {
   direction: rtl;
 }
 
+/* Image background dimmer */
+#youtube-audio-mode-overlay.has-image {
+  background-size: cover !important;
+  background-position: center !important;
+}
 #youtube-audio-mode-overlay.has-image::before {
   content: "";
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.6);
-  z-index: -1;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.62);
+  border-radius: 0;
+  width: 100%; height: 100%;
+  animation: none;
 }
 
-.audio-mode-content {
-  text-align: center;
-  animation: fadeIn 0.5s ease-in;
-  z-index: 2;
-  pointer-events: none; /* Re-disabled so clicks pass through to YouTube controls */
-  padding-bottom: 80px; /* Keep visuals clear of the bottom bar */
-}
-
-.audio-mode-content svg {
-  margin-bottom: 20px;
-  opacity: 0.9;
-  animation: pulse 2s ease-in-out infinite;
-}
-
-.audio-mode-content h2 {
-  font-size: 28px;
-  font-weight: 700;
-  margin: 0 0 10px 0;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
-}
-
-.audio-mode-content p {
-  font-size: 16px;
-  opacity: 0.9;
-  margin: 0 0 30px 0;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
-}
-
-.audio-visualizer {
-  display: flex;
-  gap: 6px;
-  justify-content: center;
-  align-items: flex-end;
-  height: 40px;
-}
-
-.audio-visualizer .bar {
-  width: 4px;
-  background: white;
-  border-radius: 4px;
-  animation: wave 1s ease-in-out infinite;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
-}
-
-/* Pause animation when video is paused */
-.audio-visualizer.paused .bar {
-  animation-play-state: paused;
-  height: 10px;
-}
-
-.audio-visualizer .bar:nth-child(1) {
-  animation-delay: 0s;
-}
-.audio-visualizer .bar:nth-child(2) {
-  animation-delay: 0.1s;
-}
-.audio-visualizer .bar:nth-child(3) {
-  animation-delay: 0.2s;
-}
-.audio-visualizer .bar:nth-child(4) {
-  animation-delay: 0.3s;
-}
-.audio-visualizer .bar:nth-child(5) {
-  animation-delay: 0.4s;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: scale(0.9);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-@keyframes pulse {
-  0%,
-  100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.1);
-  }
-}
-
-@keyframes wave {
-  0%,
-  100% {
-    height: 10px;
-  }
-  50% {
-    height: 30px;
-  }
-}
-
-/* Ensure YouTube's native controls stay strictly on top */
+/* Ensure YouTube's native controls stay on top */
 .html5-video-player .ytp-chrome-bottom,
 .html5-video-player .ytp-settings-menu,
-.html5-video-player .ytp-popup {
+.html5-video-player .ytp-popup,
+#movie_player .ytp-chrome-bottom {
   z-index: 100 !important;
 }
 
-/* Custom Premium glassmorphic interface additions */
-#youtube-audio-mode-overlay {
-  background: radial-gradient(circle at center, rgba(16, 20, 30, 0.96) 0%, rgba(8, 10, 15, 0.98) 100%) !important;
-  backdrop-filter: blur(16px) !important;
-  -webkit-backdrop-filter: blur(16px) !important;
-  pointer-events: auto !important; /* Allow clicks on overlay buttons */
-}
-
-/* Prevent clicks from hitting video element underneath unless on specific controls */
+/* =====================================================
+   Content wrapper
+   ===================================================== */
 .audio-mode-content {
-  pointer-events: auto !important;
+  position: relative;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  max-width: 90%;
-  padding-bottom: 40px !important; /* Adjust to stay clear of bottom controls */
+  gap: 14px;
+  max-width: 520px;
+  width: 90%;
+  padding-bottom: 60px; /* clear bottom controls */
+  animation: fadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: auto;
 }
 
-.am-live-stats-box {
-  margin-top: 15px;
-  padding: 16px 28px;
+/* =====================================================
+   Brand row
+   ===================================================== */
+.am-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.am-brand-name {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #fff 0%, #c4b5fd 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.am-brand-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #a5f3c8;
+  background: rgba(0, 229, 160, 0.12);
+  border: 1px solid rgba(0, 229, 160, 0.25);
+  padding: 3px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+}
+
+/* =====================================================
+   Audio Visualizer — 16 bars
+   ===================================================== */
+.audio-visualizer {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  align-items: flex-end;
+  height: 52px;
+  padding: 4px 0;
+}
+
+.audio-visualizer .bar {
+  width: 5px;
+  background: linear-gradient(to top, #6c3ae8, #00e5a0);
+  border-radius: 3px 3px 2px 2px;
+  animation: wave 1.1s ease-in-out infinite;
+  box-shadow: 0 0 8px rgba(0, 229, 160, 0.4);
+  min-height: 6px;
+}
+
+/* 16 bars with staggered delays for a natural wave */
+.audio-visualizer .bar:nth-child(1)  { animation-delay: 0.00s; }
+.audio-visualizer .bar:nth-child(2)  { animation-delay: 0.07s; }
+.audio-visualizer .bar:nth-child(3)  { animation-delay: 0.14s; }
+.audio-visualizer .bar:nth-child(4)  { animation-delay: 0.21s; }
+.audio-visualizer .bar:nth-child(5)  { animation-delay: 0.28s; }
+.audio-visualizer .bar:nth-child(6)  { animation-delay: 0.35s; }
+.audio-visualizer .bar:nth-child(7)  { animation-delay: 0.42s; }
+.audio-visualizer .bar:nth-child(8)  { animation-delay: 0.49s; }
+.audio-visualizer .bar:nth-child(9)  { animation-delay: 0.42s; }
+.audio-visualizer .bar:nth-child(10) { animation-delay: 0.35s; }
+.audio-visualizer .bar:nth-child(11) { animation-delay: 0.28s; }
+.audio-visualizer .bar:nth-child(12) { animation-delay: 0.21s; }
+.audio-visualizer .bar:nth-child(13) { animation-delay: 0.14s; }
+.audio-visualizer .bar:nth-child(14) { animation-delay: 0.07s; }
+.audio-visualizer .bar:nth-child(15) { animation-delay: 0.00s; }
+.audio-visualizer .bar:nth-child(16) { animation-delay: 0.07s; }
+
+.audio-visualizer.paused .bar {
+  animation-play-state: paused;
+  height: 8px !important;
+  opacity: 0.5;
+}
+
+/* =====================================================
+   Sub-description
+   ===================================================== */
+.audio-mode-content p {
+  font-size: 13px;
+  opacity: 0.65;
+  margin: 0;
+  text-align: center;
+  letter-spacing: 0.2px;
+}
+
+/* =====================================================
+   Stats row — two cards side by side
+   ===================================================== */
+.am-stats-row {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
   background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 16px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255,255,255,0.06);
+  min-width: 260px;
+}
+
+.am-stat-card {
+  flex: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
-  min-width: 220px;
-  transition: all 0.3s ease;
+  justify-content: center;
+  gap: 4px;
+  padding: 16px 20px;
 }
 
-.am-live-stats-box:hover {
-  background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(255, 255, 255, 0.12);
-  transform: translateY(-2px);
+.am-stat-divider {
+  width: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 12px 0;
 }
 
-.am-live-stats-label {
-  font-size: 11px;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.6);
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
+.am-stat-icon {
+  font-size: 18px;
+  line-height: 1;
 }
 
-.am-live-stats-value {
-  font-size: 32px;
+.am-stat-val {
+  font-size: 26px;
   font-weight: 800;
-  color: #ffffff;
-  text-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  color: #fff;
   font-feature-settings: "tnum";
+  letter-spacing: -1px;
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
 }
 
-.am-live-stats-badge {
-  font-size: 9.5px;
-  font-weight: 600;
-  color: #38bdf8;
-  background: rgba(56, 189, 248, 0.15);
-  padding: 3px 10px;
-  border-radius: 20px;
-  border: 1px solid rgba(56, 189, 248, 0.2);
-  display: inline-flex;
+.am-stat-val.am-stat-pct {
+  color: #00e5a0;
+  text-shadow: 0 0 20px rgba(0, 229, 160, 0.4);
+}
+
+.am-stat-lbl {
+  font-size: 10px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  text-align: center;
+}
+
+/* =====================================================
+   Disable button
+   ===================================================== */
+#am-quick-disable-btn {
+  display: flex;
   align-items: center;
   gap: 6px;
-}
-
-.am-live-stats-badge::before {
-  content: "";
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  background: #38bdf8;
-  border-radius: 50%;
-  animation: pulse-blue 1.5s infinite;
-}
-
-#am-quick-disable-btn {
-  margin-top: 15px;
-  padding: 8px 20px;
+  padding: 10px 28px;
   font-family: "Cairo", sans-serif !important;
   font-size: 13px;
-  font-weight: 600;
-  color: #ffffff;
-  background: #ff0033; /* Pure clean red */
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #e8003a 0%, #c4003a 100%);
   border: none;
-  border-radius: 24px;
+  border-radius: 50px;
   cursor: pointer;
-  box-shadow: 0 4px 15px rgba(255, 0, 51, 0.3);
-  transition: all 0.2s ease;
+  box-shadow: 0 4px 20px rgba(232, 0, 58, 0.35), 0 0 0 1px rgba(255,255,255,0.06);
+  transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
   pointer-events: auto !important;
+  letter-spacing: 0.3px;
+}
+
+#am-quick-disable-btn::before {
+  content: "⏹";
+  font-size: 11px;
 }
 
 #am-quick-disable-btn:hover {
-  background: #ff3355;
-  transform: scale(1.05);
-  box-shadow: 0 6px 20px rgba(255, 0, 51, 0.5);
+  background: linear-gradient(135deg, #ff1a52 0%, #e0003a 100%);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 28px rgba(232, 0, 58, 0.5);
 }
 
 #am-quick-disable-btn:active {
-  transform: scale(0.98);
+  transform: scale(0.97);
 }
 
+/* =====================================================
+   Developer credit
+   ===================================================== */
 .am-developer-credit {
-  margin-top: 25px;
-  font-size: 10px;
-  color: rgba(255, 255, 255, 0.4);
   display: flex;
   align-items: center;
   gap: 8px;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.35);
   pointer-events: auto !important;
 }
 
+.am-developer-credit strong {
+  color: rgba(255, 255, 255, 0.55);
+  font-weight: 600;
+}
+
 .am-developer-credit a {
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.5);
   text-decoration: none;
   font-weight: 500;
-  transition: color 0.2s ease;
+  transition: color 0.2s;
 }
 
-.am-developer-credit a:hover {
-  color: #38bdf8;
+.am-developer-credit a:hover { color: #00e5a0; }
+
+.am-divider { opacity: 0.25; }
+
+/* =====================================================
+   Keyframes
+   ===================================================== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0)   scale(1); }
 }
 
-.am-divider {
-  opacity: 0.3;
+@keyframes wave {
+  0%, 100% { height: 8px;  }
+  50%       { height: 44px; }
 }
 
-@keyframes pulse-blue {
-  0% {
-    box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.7);
-  }
-  70% {
-    box-shadow: 0 0 0 6px rgba(56, 189, 248, 0);
-  }
-  100% {
-    box-shadow: 0 0 0 0 rgba(56, 189, 248, 0);
-  }
+@keyframes orb-drift {
+  from { transform: translate(0, 0); }
+  to   { transform: translate(20px, 20px); }
 }
 
-/* Response adjustments for small embedded players */
-@media (max-width: 580px) {
-  .audio-mode-content h2 {
-    font-size: 20px;
-    margin-bottom: 5px;
-  }
-  .audio-mode-content p {
-    font-size: 12px;
-    margin-bottom: 10px;
-  }
-  .am-live-stats-box {
-    padding: 10px 20px;
-    min-width: 160px;
-    margin-top: 8px;
-  }
-  .am-live-stats-value {
-    font-size: 24px;
-  }
-  #am-quick-disable-btn {
-    padding: 6px 16px;
-    font-size: 11px;
-    margin-top: 8px;
-  }
-  .am-developer-credit {
-    margin-top: 15px;
-  }
+/* =====================================================
+   Responsive: small/embedded players
+   ===================================================== */
+@media (max-width: 480px) {
+  .audio-mode-content { gap: 10px; padding-bottom: 50px; }
+  .am-brand-name  { font-size: 17px; }
+  .audio-visualizer { height: 38px; }
+  .audio-visualizer .bar { width: 4px; }
+  .am-stat-val    { font-size: 20px; }
+  .am-stat-card   { padding: 12px 14px; }
+  .am-stats-row   { min-width: 200px; }
+  #am-quick-disable-btn { padding: 8px 22px; font-size: 12px; }
+  .am-developer-credit  { font-size: 9px; }
 }
-
-/* Music Player Interface */

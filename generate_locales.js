@@ -40,8 +40,9 @@ const ALL_LOCALES = {
     imageHint: "Paste a direct image URL.",
     restoreQualityLabel: "Quality after turning off:",
     qualityAuto: "Auto",
-    developedBy: "YouSound",
-    support: "Support"
+    developedBy: "Developed by: Basem Meshali",
+    supportBtn: "☕ Support Extension",
+    sponsorBtn: "Supported by Saqqr Digital Marketing & Software"
   },
   ar: {
     appName: "يوساوند",
@@ -78,8 +79,9 @@ const ALL_LOCALES = {
     imageHint: "الصق رابطًا مباشرًا لصورة.",
     restoreQualityLabel: "الجودة بعد الإيقاف:",
     qualityAuto: "تلقائي",
-    developedBy: "يوساوند",
-    support: "الدعم"
+    developedBy: "تطوير: باسم مشالي (@basem16)",
+    supportBtn: "☕ دعم الإضافة",
+    sponsorBtn: "بدعم من الصقر للتسويق الرقمي والبرمجيات"
   },
   de: { appName: "YouSound", extDescription: "YouTube Nur-Audio-Modus - Reiner Klang, kein Datenverschwendung.", toggleCommand: "YouSound umschalten", appDesc: "Reiner Klang. Kein Abfall.", activeTitle: "YouSound Aktiv", activeDesc: "Nur-Audio-Modus - Daten sparen", noVideo: "Kein Video läuft", shortcut: "Tastenkürzel:", thisMonth: "Diesen Monat", allTime: "Gesamt", usedData: "Verbrauchte Daten", savedData: "Gespart vs 720p", savingPercent: "Gespart", listenedTime: "Gehört", activeTime: "Aktiv", sleepTimer: "Schlaf-Timer", sleepTimerOff: "Aus", sleepTimerActive: "Timer aktiv:", sleepTimerEnded: "YouSound hat die Wiedergabe pausiert", exportStats: "Statistiken exportieren", pipBtn: "Bild-in-Bild", chapters: "Kapitel", volumeLabel: "Lautstärke", appearance: "Erscheinungsbild", backgroundType: "Hintergrundstil", color: "Verlauf", image: "Bild", presets: "Voreinstellungen", customColor: "Benutzerdefinierte Farbe", imageUrl: "Bild-URL", apply: "Anwenden", imageHint: "Direkte Bild-URL einfügen.", restoreQualityLabel: "Qualität nach Deaktivierung:", qualityAuto: "Auto", developedBy: "YouSound", support: "Support" },
   fil: { appName: "YouSound", extDescription: "YouTube Audio Only Mode - Purong audio, walang aksaya.", toggleCommand: "I-toggle ang YouSound", appDesc: "Purong Audio. Walang Aksaya.", activeTitle: "YouSound Aktibo", activeDesc: "Audio lamang - Nakatipid ng data", noVideo: "Walang Video na Nagpe-play", shortcut: "Shortcut:", thisMonth: "Ngayong Buwan", allTime: "Lahat ng Oras", usedData: "Data na Ginamit", savedData: "Natipid vs 720p", savingPercent: "Natipid", listenedTime: "Nakinig", activeTime: "Aktibo", sleepTimer: "Sleep Timer", sleepTimerOff: "Naka-off", sleepTimerActive: "Timer aktibo:", sleepTimerEnded: "Ni-pause ng YouSound ang playback", exportStats: "I-export ang Stats", pipBtn: "Picture in Picture", chapters: "Mga Kabanata", volumeLabel: "Volume", appearance: "Hitsura", backgroundType: "Estilo ng Background", color: "Gradient", image: "Larawan", presets: "Mga Preset", customColor: "Custom na Kulay", imageUrl: "URL ng Larawan", apply: "Ilapat", imageHint: "I-paste ang direktang URL ng larawan.", restoreQualityLabel: "Kalidad pagkatapos i-off:", qualityAuto: "Auto", developedBy: "YouSound", support: "Suporta" },
@@ -128,6 +130,58 @@ const ALL_LOCALES = {
   ms: { appName: "YouSound", extDescription: "Mod Audio Sahaja YouTube - Audio tulen, sifar pembaziran data.", toggleCommand: "Togol YouSound", appDesc: "Audio tulen. Sifar pembaziran.", activeTitle: "YouSound Aktif", activeDesc: "Audio sahaja - Jimat data", noVideo: "Tiada Video Dimainkan", shortcut: "Pintasan:", thisMonth: "Bulan Ini", allTime: "Sepanjang Masa", usedData: "Data Digunakan", savedData: "Dijimat vs 720p", savingPercent: "Penjimatan", listenedTime: "Didengar", activeTime: "Aktif", sleepTimer: "Pemasa Tidur", sleepTimerOff: "Mati", sleepTimerActive: "Pemasa aktif:", sleepTimerEnded: "YouSound menjeda main balik", exportStats: "Eksport Statistik", pipBtn: "Gambar dalam Gambar", chapters: "Bab", volumeLabel: "Kelantangan", appearance: "Penampilan", backgroundType: "Gaya Latar Belakang", color: "Kecerunan", image: "Imej", presets: "Tetapan Praset", customColor: "Warna Tersuai", imageUrl: "URL Imej", apply: "Guna", imageHint: "Tampal URL imej terus.", restoreQualityLabel: "Kualiti selepas dimatikan:", qualityAuto: "Auto", developedBy: "YouSound", support: "Sokongan" }
 };
 
+// Prefix for "Developed by" in each supported language
+const DEV_PREFIX = {
+  en: 'Developed by',
+  ar: 'تطوير',
+  de: 'Entwickelt von',
+  fr: 'Développé par',
+  es: 'Desarrollado por',
+  it: 'Sviluppato da',
+  pt_BR: 'Desenvolvido por',
+  nl: 'Ontwikkeld door',
+  tr: 'Geliştirdi',
+  ru: 'Разработал',
+  uk: 'Розробив',
+  bg: 'Разработено от',
+  pl: 'Opracował',
+  cs: 'Vyvinul',
+  sk: 'Vyvinul',
+  sv: 'Utvecklad av',
+  da: 'Udviklet af',
+  no: 'Utviklet av',
+  fi: 'Kehitti',
+  et: 'Arendanud',
+  lv: 'Izstrādāja',
+  lt: 'Sukūrė',
+  hu: 'Fejlesztő',
+  ro: 'Dezvoltat de',
+  hr: 'Razvio',
+  sl: 'Razvil',
+  sr: 'Razvio',
+  ca: 'Desenvolupat per',
+  da: 'Udviklet af',
+  el: 'Ανέπτυξε',
+  he: 'פיתח',
+  fil: 'Ginawa ni',
+  id: 'Dikembangkan oleh',
+  ms: 'Dibangunkan oleh',
+  vi: 'Phát triển bởi',
+  th: 'พัฒนาโดย',
+  ja: '開発者',
+  ko: '개발자',
+  zh_CN: '开发者',
+  zh_TW: '開發者',
+  hi: 'विकसित किया',
+  bn: 'তৈরি করেছেন',
+  mr: 'विकसित',
+  gu: 'વિકસિત',
+  ta: 'உருவாக்கியவர்',
+  te: 'అభివృద్ధి చేశారు',
+  kn: 'ಅಭಿವೃದ್ಧಿಪಡಿಸಿದವರು',
+  ml: 'വികസിപ്പിച്ചത്'
+};
+
 // Generate all locale files
 const localesDir = path.join(__dirname, '_locales');
 let count = 0;
@@ -143,7 +197,9 @@ Object.keys(ALL_LOCALES).forEach(locale => {
   };
 
   const baseAppName = (locale === 'ar') ? "يوساوند - وضع تشغيل يوتيوب صوت فقط" : "YouSound - YouTube Audio Only Mode";
-  const finalMsgs = Object.assign({}, defaults, ALL_LOCALES[locale], { appName: baseAppName });
+  const devPrefix = DEV_PREFIX[locale] || 'Developed by';
+  const devBy = `${devPrefix}: Basem Meshali`;
+  const finalMsgs = Object.assign({}, defaults, ALL_LOCALES[locale], { appName: baseAppName, developedBy: devBy });
 
   const chromeFormat = {};
   Object.entries(finalMsgs).forEach(([key, message]) => {

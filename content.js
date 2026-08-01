@@ -620,6 +620,10 @@ if (!window.__youtubeAudioModeLoaded) {
         }
     }
 
+    // Bandwidth estimates (realistic averages)
+    const AUDIO_MB_PER_SEC  = 0.065;  // 144p audio-only ~520kbps
+    const VIDEO720_MB_PER_SEC = 0.31; // 720p video ~2.5Mbps
+
     function flushStatsToStorage() {
         if (pendingStats.listened === 0 && pendingStats.active === 0) return;
         if (!chrome.runtime?.id || !chrome.storage?.local) return;
@@ -629,13 +633,28 @@ if (!window.__youtubeAudioModeLoaded) {
         pendingStats.listened = 0;
         pendingStats.active = 0;
 
+        // Calculate real MB from seconds
+        const listenedSec = toFlush.listened;
+        const activeSec   = toFlush.active;
+        const usedMB  = parseFloat((listenedSec * AUDIO_MB_PER_SEC).toFixed(4));
+        const savedMB = parseFloat((listenedSec * (VIDEO720_MB_PER_SEC - AUDIO_MB_PER_SEC)).toFixed(4));
+
+        // Send to background.js so popup.js can read from sync storage
+        try {
+            chrome.runtime.sendMessage({
+                action: 'updateStats',
+                delta: { usedMB, savedMB, listenedSec, activeSec }
+            }).catch(() => {});
+        } catch (e) {}
+
+        // Also keep local log for future reference
         chrome.storage.local.get(['statsLogs', 'activeLogs'], (result) => {
             if (chrome.runtime.lastError) return;
             const statsLogs = result.statsLogs || {};
             const activeLogs = result.activeLogs || {};
 
-            statsLogs[today] = (statsLogs[today] || 0) + toFlush.listened;
-            activeLogs[today] = (activeLogs[today] || 0) + toFlush.active;
+            statsLogs[today] = (statsLogs[today] || 0) + listenedSec;
+            activeLogs[today] = (activeLogs[today] || 0) + activeSec;
 
             pruneOldEntries(statsLogs);
             pruneOldEntries(activeLogs);
@@ -716,7 +735,11 @@ if (!window.__youtubeAudioModeLoaded) {
 
         if (audioModeOverlay) audioModeOverlay.remove();
 
-        const videoContainer = document.querySelector('.html5-video-container') || document.querySelector('#player-container');
+        // Attach to the full player element so the overlay covers the entire black area
+        const videoContainer = document.getElementById('movie_player')
+                            || document.querySelector('.html5-video-player')
+                            || document.querySelector('.html5-video-container')
+                            || document.querySelector('#player-container');
         if (!videoContainer) return;
 
         audioModeOverlay = document.createElement('div');
@@ -724,37 +747,57 @@ if (!window.__youtubeAudioModeLoaded) {
 
         audioModeOverlay.innerHTML = `
     <div class="audio-mode-content">
-      <h2 id="am-overlay-title"></h2>
-      <p id="am-overlay-desc"></p>
-      
+      <div class="am-brand-row">
+        <span class="am-brand-name">YouSound</span>
+        <span class="am-brand-badge" id="am-overlay-title"></span>
+      </div>
+
       <div class="audio-visualizer">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
         <span class="bar"></span>
       </div>
 
-      <div class="am-live-stats-box">
-        <div class="am-live-stats-label" id="am-overlay-stats-label"></div>
-        <div class="am-live-stats-value" id="am-live-saving-value">0.00 MB</div>
-        <div class="am-live-stats-badge" id="am-overlay-stats-badge"></div>
+      <p id="am-overlay-desc"></p>
+
+      <div class="am-stats-row">
+        <div class="am-stat-card">
+          <div class="am-stat-icon">💾</div>
+          <div class="am-stat-val" id="am-live-saving-value">0.00</div>
+          <div class="am-stat-lbl" id="am-overlay-stats-label"></div>
+        </div>
+        <div class="am-stat-divider"></div>
+        <div class="am-stat-card">
+          <div class="am-stat-icon">⚡</div>
+          <div class="am-stat-val am-stat-pct">~83%</div>
+          <div class="am-stat-lbl" id="am-overlay-stats-badge"></div>
+        </div>
       </div>
 
       <button id="am-quick-disable-btn"></button>
 
       <div class="am-developer-credit">
-        <span>تطوير: باسم مشالي (basem16@)</span>
+        <span id="am-dev-credit">Developed by: <strong>Basem Meshali</strong></span>
         <span class="am-divider">|</span>
         <a href="https://saqqr.com" target="_blank" rel="noopener">saqqr.com</a>
       </div>
     </div>
     `;
 
-        audioModeOverlay.querySelector('#am-overlay-title').textContent = t('activeTitle');
-        audioModeOverlay.querySelector('#am-overlay-desc').textContent = t('activeDesc');
-        audioModeOverlay.querySelector('#am-overlay-stats-label').textContent = t('savedThisVideo');
-        audioModeOverlay.querySelector('#am-overlay-stats-badge').textContent = t('realTimeSaving');
+        const overlayTitleEl = audioModeOverlay.querySelector('#am-overlay-title');
+        if (overlayTitleEl) overlayTitleEl.textContent = t('activeTitle') || 'Audio Only';
+        audioModeOverlay.querySelector('#am-overlay-desc').textContent = t('activeDesc') || 'Pure audio. Zero waste.';
+        audioModeOverlay.querySelector('#am-overlay-stats-label').textContent = t('savedThisVideo') || 'Saved this video:';
+        audioModeOverlay.querySelector('#am-overlay-stats-badge').textContent = t('realTimeSaving') || 'Real-time saving';
+        // Dev credit: show localized "Developed by"
+        const devCreditEl = audioModeOverlay.querySelector('#am-dev-credit');
+        if (devCreditEl) {
+            const devText = t('developedBy') || 'Developed by: Basem Meshali';
+            devCreditEl.innerHTML = devText.replace('Basem Meshali', '<strong>Basem Meshali</strong>');
+        }
         
         const disableBtn = audioModeOverlay.querySelector('#am-quick-disable-btn');
         disableBtn.textContent = t('disableAudioMode');
