@@ -45,7 +45,21 @@ if (!window.__youtubeAudioModeLoaded) {
     // Bi-directional Sync Variables
     let programmaticQualityLock = 0;
     let userManuallyChangedQuality = false;
-    let currentRestoreQuality = 'hd720';
+    let currentRestoreQuality = 'preserve';
+    let savedOriginalQuality = null;
+
+    function captureOriginalQuality() {
+        try {
+            const player = document.getElementById('movie_player');
+            if (player && typeof player.getPlaybackQuality === 'function') {
+                const q = player.getPlaybackQuality();
+                if (q && q !== 'tiny' && q !== 'small' && q !== 'unknown') {
+                    savedOriginalQuality = q;
+                    console.log('[Audio Mode] Saved original quality:', savedOriginalQuality);
+                }
+            }
+        } catch (e) {}
+    }
 
     // Quality mapping for fallback labels and settings click
     const QUALITY_MAP = {
@@ -263,6 +277,7 @@ if (!window.__youtubeAudioModeLoaded) {
         if (!isRetry) {
             enableRetries = 0;
             userManuallyChangedQuality = false;
+            captureOriginalQuality();
             injectYouTubeAPIHook();
         }
 
@@ -596,7 +611,12 @@ if (!window.__youtubeAudioModeLoaded) {
 
         try {
             const availableLevels = player.getAvailableQualityLevels ? player.getAvailableQualityLevels() : [];
-            let target = currentRestoreQuality || 'hd720';
+            let target = currentRestoreQuality || 'preserve';
+
+            // If target is 'preserve', restore the recorded original quality before audio mode, or fallback to auto
+            if (target === 'preserve') {
+                target = savedOriginalQuality || 'auto';
+            }
 
             // Fallback: degrade to auto if preferred quality not available on this video
             if (target !== 'auto' && availableLevels.length > 0 && !availableLevels.includes(target)) {
@@ -605,8 +625,10 @@ if (!window.__youtubeAudioModeLoaded) {
 
             let uiTargetText = 'Auto';
             if (target !== 'auto' && QUALITY_MAP[target]) {
-                uiTargetText = QUALITY_MAP[target].labelEn; // e.g. '720p', '1080p'
+                uiTargetText = QUALITY_MAP[target].labelEn; // e.g. '480p', '720p', '1080p'
             }
+
+            console.log('[Audio Mode] Restoring quality to:', target, '(UI label:', uiTargetText, ')');
 
             if (player.setPlaybackQualityRange) player.setPlaybackQualityRange('auto', 'auto');
             if (player.setPlaybackQuality) player.setPlaybackQuality(target);
