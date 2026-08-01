@@ -32,7 +32,8 @@
   -webkit-backdrop-filter: blur(4px);
   pointer-events: auto !important;
   transition: background 0.4s ease;
-  overflow: hidden;
+  overflow: hidden !important;   /* prevent content from spilling outside */
+  pointer-events: auto !important;
 }
 
 /* When user picks a custom solid/gradient colour */
@@ -98,10 +99,12 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 14px;
+  gap: 10px;
   max-width: 520px;
   width: 90%;
-  padding-bottom: 60px; /* clear bottom controls */
+  max-height: calc(100% - 70px); /* 70px = bottom controls clearance */
+  padding-bottom: 0;
+  overflow: hidden;
   animation: fadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1);
   pointer-events: auto;
 }
@@ -144,8 +147,9 @@
   gap: 4px;
   justify-content: center;
   align-items: flex-end;
-  height: 52px;
-  padding: 4px 0;
+  height: 42px;      /* slightly shorter to save vertical space */
+  flex-shrink: 0;
+  padding: 2px 0;
 }
 
 .audio-visualizer .bar {
@@ -213,8 +217,8 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 4px;
-  padding: 16px 20px;
+  gap: 3px;
+  padding: 12px 16px;
 }
 
 .am-stat-divider {
@@ -229,7 +233,7 @@
 }
 
 .am-stat-val {
-  font-size: 26px;
+  font-size: 22px;
   font-weight: 800;
   color: #fff;
   font-feature-settings: "tnum";
@@ -338,14 +342,16 @@
 /* =====================================================
    Responsive: small/embedded players
    ===================================================== */
-@media (max-width: 480px) {
-  .audio-mode-content { gap: 10px; padding-bottom: 50px; }
-  .am-brand-name  { font-size: 17px; }
-  .audio-visualizer { height: 38px; }
-  .audio-visualizer .bar { width: 4px; }
-  .am-stat-val    { font-size: 20px; }
-  .am-stat-card   { padding: 12px 14px; }
-  .am-stats-row   { min-width: 200px; }
-  #am-quick-disable-btn { padding: 8px 22px; font-size: 12px; }
+@media (max-width: 480px), (max-height: 380px) {
+  .audio-mode-content { gap: 6px; }
+  .am-brand-name  { font-size: 15px; }
+  .am-brand-badge { font-size: 9px; padding: 2px 7px; }
+  .audio-visualizer { height: 28px; }
+  .audio-visualizer .bar { width: 3px; }
+  .am-stat-val    { font-size: 17px; }
+  .am-stat-card   { padding: 8px 12px; }
+  .am-stats-row   { min-width: 180px; }
+  #am-quick-disable-btn { padding: 7px 18px; font-size: 11px; }
   .am-developer-credit  { font-size: 9px; }
+  .audio-mode-content p { font-size: 11px; }
 }

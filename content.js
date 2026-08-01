@@ -620,9 +620,14 @@ if (!window.__youtubeAudioModeLoaded) {
         }
     }
 
-    // Bandwidth estimates (realistic averages)
-    const AUDIO_MB_PER_SEC  = 0.065;  // 144p audio-only ~520kbps
-    const VIDEO720_MB_PER_SEC = 0.31; // 720p video ~2.5Mbps
+    // ── Bandwidth estimates (realistic YouTube averages) ──────────────────────
+    // 144p audio-only (tiny quality): ~100 kbps = 0.0125 MB/s
+    // 720p HD video reference:        ~2.5 Mbps  = 0.3125 MB/s
+    // These two constants drive BOTH the overlay display AND the popup stats.
+    const AUDIO_MB_PER_SEC   = 0.0125; // what we actually consume
+    const VIDEO720_MB_PER_SEC = 0.3125; // what the user would have consumed
+    const SAVE_MB_PER_SEC    = VIDEO720_MB_PER_SEC - AUDIO_MB_PER_SEC; // = 0.3000
+    const SAVING_PCT         = Math.round((SAVE_MB_PER_SEC / VIDEO720_MB_PER_SEC) * 100); // = 96%
 
     function flushStatsToStorage() {
         if (pendingStats.listened === 0 && pendingStats.active === 0) return;
@@ -637,7 +642,7 @@ if (!window.__youtubeAudioModeLoaded) {
         const listenedSec = toFlush.listened;
         const activeSec   = toFlush.active;
         const usedMB  = parseFloat((listenedSec * AUDIO_MB_PER_SEC).toFixed(4));
-        const savedMB = parseFloat((listenedSec * (VIDEO720_MB_PER_SEC - AUDIO_MB_PER_SEC)).toFixed(4));
+        const savedMB = parseFloat((listenedSec * SAVE_MB_PER_SEC).toFixed(4));
 
         // Send to background.js so popup.js can read from sync storage
         try {
@@ -772,7 +777,7 @@ if (!window.__youtubeAudioModeLoaded) {
         <div class="am-stat-divider"></div>
         <div class="am-stat-card">
           <div class="am-stat-icon">⚡</div>
-          <div class="am-stat-val am-stat-pct">~83%</div>
+          <div class="am-stat-val am-stat-pct" id="am-overlay-saving-pct">~83%</div>
           <div class="am-stat-lbl" id="am-overlay-stats-badge"></div>
         </div>
       </div>
@@ -792,6 +797,9 @@ if (!window.__youtubeAudioModeLoaded) {
         audioModeOverlay.querySelector('#am-overlay-desc').textContent = t('activeDesc') || 'Pure audio. Zero waste.';
         audioModeOverlay.querySelector('#am-overlay-stats-label').textContent = t('savedThisVideo') || 'Saved this video:';
         audioModeOverlay.querySelector('#am-overlay-stats-badge').textContent = t('realTimeSaving') || 'Real-time saving';
+        // Set the accurate saving % based on real constants (vs 720p)
+        const pctEl = audioModeOverlay.querySelector('#am-overlay-saving-pct');
+        if (pctEl) pctEl.textContent = '~' + SAVING_PCT + '%';
         // Dev credit: show localized "Developed by"
         const devCreditEl = audioModeOverlay.querySelector('#am-dev-credit');
         if (devCreditEl) {
@@ -843,7 +851,8 @@ if (!window.__youtubeAudioModeLoaded) {
         
         // Initial draw
         const updateLiveSavingsDisplay = () => {
-            const mbSaved = (currentVideoSavedSeconds / 60) * 18.0;
+            // Use same SAVE_MB_PER_SEC constant as flushStatsToStorage → numbers match popup
+            const mbSaved = currentVideoSavedSeconds * SAVE_MB_PER_SEC;
             const unit = currentLanguage === 'ar' ? " م.ب" : " MB";
             const valEl = audioModeOverlay.querySelector('#am-live-saving-value');
             if (valEl) {
