@@ -242,6 +242,16 @@ if (!window.__youtubeAudioModeLoaded) {
         } else if (request.action === 'getVolume') {
             const video = getVideoElement();
             sendResponse({ volume: video ? video.volume : 1, muted: video ? video.muted : false });
+        } else if (request.action === 'flushStats') {
+            // Popup asks for an immediate flush so it shows the most current numbers
+            flushStatsToStorage();
+            sendResponse({ ok: true });
+        } else if (request.action === 'getMediaState') {
+            const state = getPlaybackState();
+            sendResponse(state ? { ok: true, ...state } : { ok: false });
+        } else if (request.action === 'updateOverlay') {
+            updateOverlayLanguage().then(() => sendResponse({ ok: true }));
+            return true;
         }
     });
 

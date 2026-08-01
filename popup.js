@@ -379,7 +379,8 @@ async function refreshStats(period) {
   setText('ys-stat-listened', formatTimeStat(s.listenedSec || 0));
 
   const total = (s.usedMB || 0) + (s.savedMB || 0);
-  const pct = total > 0 ? Math.round((s.savedMB || 0) / total * 100) : 98;
+  // Default 96% = (0.3000 / 0.3125) × 100 when no data yet, matching our bandwidth constants
+  const pct = total > 0 ? Math.round((s.savedMB || 0) / total * 100) : 96;
   setText('ys-stat-saving', pct + '%');
 }
 
@@ -637,6 +638,10 @@ async function init() {
   bindEvents();
 
   if (isYT) {
+    // Ask content.js to flush pending stats NOW so popup sees fresh numbers immediately
+    if (currentTab?.id) {
+      chrome.tabs.sendMessage(currentTab.id, { action: 'flushStats' }).catch(() => {});
+    }
     if (audioModeActive) {
       startPlayerPoll();
     }
@@ -658,3 +663,11 @@ async function init() {
 }
 
 document.addEventListener('DOMContentLoaded', init);
+
+// Auto-refresh stats display whenever background.js writes new sync data
+// This keeps the popup live without any polling interval.
+chrome.storage.onChanged.addListener((changes, area) => {
+  if (area === 'sync' && changes.stats) {
+    refreshStats();
+  }
+});
