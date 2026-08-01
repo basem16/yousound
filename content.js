@@ -471,24 +471,54 @@ if (!window.__youtubeAudioModeLoaded) {
 
             if (qualityMenuItem) {
                 qualityMenuItem.click();
-                await delay(300);
+                await delay(250);
 
-                const menuItems = Array.from(document.querySelectorAll('.ytp-menuitem'));
-                const isAutoTarget = (targetText.toLowerCase() === 'auto' || targetText === 'تلقائية');
-                const targetOption = menuItems.find(item => {
-                    if (isAutoTarget) {
-                        return item.textContent.includes('Auto') || item.textContent.includes('تلقائية');
-                    }
-                    return item.textContent.includes(targetText);
-                });
+                let menuItems = Array.from(document.querySelectorAll('.ytp-menuitem'));
+                const isAutoTarget = (targetText.toLowerCase() === 'auto' || targetText === 'تلقائية' || targetText === 'تلقائي');
 
-                if (targetOption) {
-                    setProgrammaticLock();
-                    targetOption.click();
-                } else {
-                    if (targetText === '144p' && menuItems.length > 0) {
+                if (isAutoTarget) {
+                    const autoOption = menuItems.find(item => {
+                        const t = item.textContent.toLowerCase();
+                        return t.includes('auto') || t.includes('تلقائي') || t.includes('تلقائية');
+                    });
+                    if (autoOption) {
                         setProgrammaticLock();
-                        // Find the last item that has a 'p' (which is structurally the lowest resolution)
+                        autoOption.click();
+                    }
+                } else {
+                    // Check if resolution option (e.g. "480p") is directly in the quality list (excluding "Auto (480p)")
+                    let targetOption = menuItems.find(item => {
+                        const text = item.textContent;
+                        const lower = text.toLowerCase();
+                        return text.includes(targetText) && !lower.includes('auto') && !text.includes('تلقائ');
+                    });
+
+                    // In YouTube's modern UI, specific resolutions live under "Advanced" / "متقدمة"
+                    if (!targetOption) {
+                        const advancedMenuItem = menuItems.find(item => {
+                            const t = item.textContent.toLowerCase();
+                            return t.includes('advanced') ||
+                                   t.includes('متقدمة') ||
+                                   t.includes('خيارات متقدمة') ||
+                                   t.includes('avanzad') ||
+                                   t.includes('erweitert') ||
+                                   t.includes('avancé');
+                        });
+
+                        if (advancedMenuItem) {
+                            advancedMenuItem.click();
+                            await delay(250);
+                            menuItems = Array.from(document.querySelectorAll('.ytp-menuitem'));
+
+                            targetOption = menuItems.find(item => item.textContent.includes(targetText));
+                        }
+                    }
+
+                    if (targetOption) {
+                        setProgrammaticLock();
+                        targetOption.click();
+                    } else if (targetText === '144p' && menuItems.length > 0) {
+                        setProgrammaticLock();
                         const pOptions = menuItems.filter(item => item.textContent.match(/\d{3,4}p/));
                         if (pOptions.length > 0) {
                             pOptions[pOptions.length - 1].click();
@@ -497,7 +527,10 @@ if (!window.__youtubeAudioModeLoaded) {
                         }
                     } else {
                         // Fallback: click Auto/تلقائية
-                        const autoOption = menuItems.find(item => item.textContent.includes('Auto') || item.textContent.includes('تلقائية'));
+                        const autoOption = menuItems.find(item => {
+                            const t = item.textContent.toLowerCase();
+                            return t.includes('auto') || t.includes('تلقائ');
+                        });
                         if (autoOption) {
                             setProgrammaticLock();
                             autoOption.click();
@@ -630,8 +663,16 @@ if (!window.__youtubeAudioModeLoaded) {
 
             console.log('[Audio Mode] Restoring quality to:', target, '(UI label:', uiTargetText, ')');
 
-            if (player.setPlaybackQualityRange) player.setPlaybackQualityRange('auto', 'auto');
-            if (player.setPlaybackQuality) player.setPlaybackQuality(target);
+            try {
+                if (target === 'auto') {
+                    if (player.setPlaybackQualityRange) player.setPlaybackQualityRange('auto', 'auto');
+                    if (player.setPlaybackQuality) player.setPlaybackQuality('auto');
+                } else {
+                    if (player.setPlaybackQualityRange) player.setPlaybackQualityRange(target, target);
+                    if (player.setPlaybackQuality) player.setPlaybackQuality(target);
+                    if (typeof player.setInternalQuality === 'function') player.setInternalQuality(target);
+                }
+            } catch (e) {}
 
             clickQualitySetting(video, uiTargetText);
         } catch (e) {
