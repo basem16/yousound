@@ -818,11 +818,23 @@ if (!window.__youtubeAudioModeLoaded) {
         }
         
         const disableBtn = audioModeOverlay.querySelector('#am-quick-disable-btn');
-        disableBtn.textContent = t('disableAudioMode');
+        disableBtn.textContent = t('disableAudioMode') || 'Stop Audio Mode';
+
+        // Intercept at mousedown phase first to prevent YouTube's capture-phase listeners
+        const blockEvent = (e) => {
+            e.stopImmediatePropagation();
+            e.stopPropagation();
+        };
+        disableBtn.addEventListener('mousedown', blockEvent, { capture: true });
+        disableBtn.addEventListener('mouseup',   blockEvent, { capture: true });
+
+        // The actual click handler
         disableBtn.addEventListener('click', (e) => {
-            e.stopPropagation(); // Prevent triggering player clicks
+            e.stopImmediatePropagation();
+            e.stopPropagation();
+            e.preventDefault();
             disableAudioMode();
-        });
+        }, { capture: true });
 
         videoContainer.style.position = 'relative';
         videoContainer.style.width = '100%';

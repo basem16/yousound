@@ -15,7 +15,7 @@
   inset: 0 !important;
   width: 100% !important;
   height: 100% !important;
-  z-index: 1;
+  z-index: 50; /* Above YouTube click-capture layers (0-35); below controls (100) */
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -81,11 +81,15 @@
   animation: none;
 }
 
-/* Ensure YouTube's native controls stay on top */
+/* YouTube native controls must stay ABOVE our overlay */
 .html5-video-player .ytp-chrome-bottom,
 .html5-video-player .ytp-settings-menu,
 .html5-video-player .ytp-popup,
-#movie_player .ytp-chrome-bottom {
+#movie_player .ytp-chrome-bottom,
+#movie_player .ytp-settings-menu,
+#movie_player .ytp-popup,
+#movie_player .ytp-overlay,
+#movie_player .ytp-bezel-wrapper {
   z-index: 100 !important;
 }
 
